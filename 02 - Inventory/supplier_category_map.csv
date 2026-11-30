@@ -1,0 +1,14 @@
+supplier_category,description,sourcing_region,typical_lead_time_days,provenance_note
+CAT-HUMECTANT,"Humectants (sorbitol, PEG, glycerin)",Imported (region assumed GCC hub),45,Company reports primary sourcing concentrated in GCC (E01 p.4); mapping to this category ASSUMED
+CAT-SILICA,Silica abrasives,Imported (Asia assumed),60,ASSUMED
+CAT-SURF-POLYMER,"Surfactants and polymers (SLS, CMC)",Imported (GCC / Asia assumed),45,ASSUMED; E01 p.4 for GCC concentration
+CAT-FLUORIDE-SWEET,Fluoride and sweetener,Imported,60,ASSUMED
+CAT-FLAVOR-COLOR,"Flavour, cooling crystals, colour",Imported (possibly via associated companies),50,Associated-company purchases exist (E01 p.17-18); mapping ASSUMED
+CAT-TUBE,Laminated tube converters,Local / regional,30,ASSUMED
+CAT-CAP,Injection-moulded caps,Local,21,ASSUMED
+CAT-PAPERBOARD,Folding cartons,Local,14,ASSUMED
+CAT-CORRUGATED,Corrugated cases,Local,10,ASSUMED
+CAT-LABEL-TAPE-FILM,"Labels, tape, film, coding ink",Local / imported,14,ASSUMED
+CAT-MRO-OEM,Machine OEM spares,Imported,75,ASSUMED
+CAT-MRO-LOCAL,"Local MRO (belts, bearings, filters, oils)",Local,21,ASSUMED
+CAT-UTILITY,On-site utilities (RO water),In-house,0,ASSUMED

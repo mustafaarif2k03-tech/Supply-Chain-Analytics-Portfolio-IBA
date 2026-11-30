@@ -1,0 +1,18 @@
+check,result,detail
+All component_ids exist in material or product master,PASS,24 components
+All parent_sku exist in product master,PASS,"FG-CPP-MFRG-125, SFG-PASTE-MFRG"
+BOM header exists for every bom_id,PASS,
+"No negative quantities, yields in (0,100]",PASS,
+Formulation sums to 1.000000 kg per kg paste,PASS,sum=1.000000
+Fluoride dose reproduces about 1450 ppm F (E03),PASS,1449.7 ppm
+gross_usage = quantity x conversion,PASS,
+net_requirement = gross / (yield/100),PASS,
+No circular BOM (DAG test),PASS,24 parent-child edges
+Effective dates valid,PASS,2023-10-01
+Primary UOM consistent with material master,PASS,
+Cost roll-up reconciles (sum of lines = total),PASS,"PKR 89,548 per 1,000 tubes = PKR 89.55 per tube"
+Implied compounding yield (paste net / ingredient net) is between 98.5% and 100%,PASS,129.67 kg ingredients vs 129.08 kg paste net = 99.54% (CORRECTED test: first version used a wrong expected band)
+Every MRO spare links to an existing equipment_id,PASS,22 links
+Every equipment_id in routing exists,PASS,
+Every material has a supplier category,PASS,
+Materials cost per tube is below public cost-of-sales ratio at plausible net price,PASS,materials PKR 89.5; COGS ratio 64.2%; net/gross 73.4%

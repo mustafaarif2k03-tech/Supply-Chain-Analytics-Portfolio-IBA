@@ -1,0 +1,11 @@
+routing_id,operation,description,equipment_id,rate_uom,std_rate,setup_minutes,yield_percent,labour_heads,kwh_per_1000_tubes,note,provenance_tag
+RT-10,OP10,"Receipt, QC and storage of materials",-,-,-,0,100.0,3,0.8,Includes NaF locked store and flavour flammable cabinet,ASSUMED
+RT-10,OP20,Dispensing / weighing of powders and liquids,EQ-DISP-01,kg,2000,20,99.5,2,0.6,Dust control,ASSUMED
+RT-10,OP30,"Gel premix (binder hydration, humectant, hot process)",EQ-PREMIX-01,kg,1500,30,99.5,2,2.0,E06,ASSUMED
+RT-10,OP40,"Vacuum mixing: silica, flavour, SLS, then deaerate",EQ-VMIX-01,kg,3000,45,99.0,2,4.5,"E06; batch 2,500 kg ASSUMED",ASSUMED
+RT-10,OP50,"QC release (pH, viscosity, fluoride, micro) and hold",-,-,-,0,100.0,2,0.1,Quality hold ASSUMED 8-24 h,ASSUMED
+RT-20,OP60,Transfer to filler hopper,EQ-HOLD-01,kg,3000,15,99.8,1,0.3,,ASSUMED
+RT-20,OP70,"Tube filling, sealing and coding",EQ-TFILL-01,tubes/min,120,30,98.0,3,6.0,E06,ASSUMED
+RT-20,OP80,Cartoning,EQ-CARTON-01,cartons/min,100,20,99.5,2,2.2,,ASSUMED
+RT-20,OP90,"Case packing, sealing, labelling",EQ-CASEP-01,cases/min,12,15,99.9,3,1.2,72 tubes per case ASSUMED,ASSUMED
+RT-20,OP100,"Palletising, stretch wrap and dispatch to warehouse",EQ-PALLET-01,pallets/h,30,10,99.9,2,0.4,60 cases per pallet ASSUMED,ASSUMED

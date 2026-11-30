@@ -1,0 +1,3 @@
+bom_id,version,effective_from,effective_to,parent_sku,output_basis,status,provenance_tag
+BOM-FG-CPP-MFRG-125,1.0-candidate,2023-10-01,,FG-CPP-MFRG-125,"1 tube; example scales to 1,000 tubes",Candidate; student approval pending,ASSUMED
+BOM-SFG-PASTE-MFRG,1.0-candidate,2023-10-01,,SFG-PASTE-MFRG,"1 kg paste; example scales to 1,000 kg",Candidate; student approval pending,ASSUMED

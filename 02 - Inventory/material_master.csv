@@ -1,0 +1,46 @@
+material_id,material_name,material_class,uom,hazard_flag,storage_type,shelf_life_days,abc_class,supplier_category,import_flag,MOQ,lot_multiple,unit_cost_PKR,cost_low_base_high,lead_time_days,lt_low_base_high,criticality,provenance_tag,note
+RM-SORB70,Sorbitol 70% solution (humectant),RM-direct,kg,N,Ambient bulk/IBC,720,TBD,CAT-HUMECTANT,Y,5000,1250,310.0,260|310|380,45,35|45|70,High,ASSUMED,Label ingredient #1 in proxy (E03)
+RM-SILICA,Hydrated silica (abrasive and thickener),RM-direct,kg,N,Ambient dry store,1095,TBD,CAT-SILICA,Y,10000,500,430.0,360|430|520,60,40|60|90,High,ASSUMED,Label (E03); grade split not modelled
+RM-WATER-DM,Demineralised process water,RM-direct,kg,N,In-plant utility,1,TBD,CAT-UTILITY,N,0,1,0.6,0.4|0.6|1.0,0,0|0|0,Medium,ASSUMED,Produced on site (RO); costed per kg
+RM-PEG12,PEG-12 (humectant / solvent),RM-direct,kg,N,Ambient drums,730,TBD,CAT-HUMECTANT,Y,4000,220,640.0,540|640|780,45,35|45|70,Medium,ASSUMED,Label (E03)
+RM-SLS,Sodium lauryl sulfate powder (foaming agent),RM-direct,kg,N,"Dry store, dust-controlled",730,TBD,CAT-SURF-POLYMER,Y,2000,25,690.0,580|690|820,45,35|45|70,High,ASSUMED,Label (E03)
+RM-CMC,Cellulose gum / CMC (binder),RM-direct,kg,N,Ambient dry store,730,TBD,CAT-SURF-POLYMER,Y,1000,25,1150.0,950|1150|1400,50,40|50|75,Medium,ASSUMED,Label (E03)
+RM-NAF,Sodium fluoride (anticavity active),RM-direct,kg,Y,Locked toxic-material store,1095,TBD,CAT-FLUORIDE-SWEET,Y,500,25,1250.0,1000|1250|1600,60,45|60|90,High,DERIVED/ASSUMED,Active; dose DERIVED from 1450 ppm F (E03)
+RM-SACCH,Sodium saccharin (sweetener),RM-direct,kg,N,Ambient dry store,1095,TBD,CAT-FLUORIDE-SWEET,Y,500,25,1900.0,1500|1900|2400,50,40|50|75,Low,ASSUMED,Label (E03)
+RM-FLAV-RG,Spicy-fresh flavour/aroma blend (incl. eugenol),RM-direct,kg,Y,"Flammable cabinet, cool",365,TBD,CAT-FLAVOR-COLOR,Y,200,25,6200.0,4800|6200|8000,50,35|50|80,High,ASSUMED,"Label 'aroma, eugenol' (E03); blend is ASSUMED"
+RM-CRYSTAL,Cooling crystal granules (menthol-type),RM-direct,kg,N,Cool dry store,548,TBD,CAT-FLAVOR-COLOR,Y,200,25,5200.0,4000|5200|6800,60,40|60|90,Medium,ASSUMED,ASSUMED from 'cooling crystals' product claims (India listings); not on proxy label
+RM-CI16035,Colourant CI 16035 (red),RM-direct,kg,N,Ambient dry store,1095,TBD,CAT-FLAVOR-COLOR,Y,25,1,36000.0,28000|36000|48000,60,40|60|90,Low,ASSUMED,Label CI 16035 (E03)
+PM-TUBE-125,"Printed laminated empty tube, 125 g size, with shoulder",PM-primary,each,N,Dry covered store,365,TBD,CAT-TUBE,N,100000,5000,23.0,19|23|28,30,20|30|45,High,ASSUMED,"Recyclable tube (E02, E07); material grade ASSUMED"
+PM-CAP,Tube cap (PP),PM-primary,each,N,Dry covered store,1095,TBD,CAT-CAP,N,100000,10000,4.8,4.0|4.8|6.0,21,14|21|35,High,ASSUMED,ASSUMED separate purchased cap
+PM-CARTON-IN,Printed folding carton (inner box),PM-secondary,each,N,"Dry covered store, humidity controlled",365,TBD,CAT-PAPERBOARD,N,50000,2500,9.0,7.5|9.0|11,14,10|14|25,Medium,ASSUMED,Tube-in-carton pack (E07 shows carton); Pakistan pack ASSUMED
+PM-SHIPPER-72,Corrugated shipper case (72 tubes),PM-tertiary,each,N,Dry covered store,365,TBD,CAT-CORRUGATED,N,2000,100,330.0,280|330|400,10,7|10|18,Medium,ASSUMED,72 per case ASSUMED
+PM-TAPE,Case sealing tape 48 mm,PM-tertiary,m,N,Dry store,365,TBD,CAT-LABEL-TAPE-FILM,N,1000,100,1.9,1.5|1.9|2.4,14,10|14|25,Low,ASSUMED,ASSUMED 4 m per case
+PM-LABEL-CASE,Case label (barcode / batch),PM-tertiary,each,N,Dry store,365,TBD,CAT-LABEL-TAPE-FILM,N,20000,1000,3.5,2.5|3.5|5.0,14,10|14|25,Low,ASSUMED,1 per case ASSUMED
+PM-STRETCH,Pallet stretch film,PM-tertiary,kg,N,Dry store,365,TBD,CAT-LABEL-TAPE-FILM,N,200,20,480.0,400|480|600,14,10|14|25,Low,ASSUMED,0.3 kg per pallet ASSUMED
+IC-INK-CODING,Inkjet coding ink and make-up fluid,Indirect consumable,ml,Y,Flammable cabinet,365,TBD,CAT-LABEL-TAPE-FILM,Y,10000,1000,3.0,2.2|3.0|4.0,30,20|30|60,Low,ASSUMED,0.02 ml per tube ASSUMED
+RM-GLYCERIN,Glycerin 99.5% (substitute for part of sorbitol),RM-alternate,kg,N,Ambient drums,1095,TBD,CAT-HUMECTANT,Y,4000,250,420.0,340|420|520,45,35|45|70,Medium,ASSUMED,Alternate; partial technical substitute (E07 lists glycerin in other MaxFresh variants)
+RM-SLS30,Sodium lauryl sulfate 30% solution (substitute for SLS powder),RM-alternate,kg,N,Ambient drums,365,TBD,CAT-SURF-POLYMER,Y,2000,200,260.0,190|260|330,45,35|45|70,Medium,ASSUMED,Alternate; 1 kg powder replaces about 3.33 kg of 30% solution (ASSUMED)
+RM-SILICA-B,"Hydrated silica, second-source grade",RM-alternate,kg,N,Ambient dry store,1095,TBD,CAT-SILICA,Y,10000,500,445.0,370|445|540,65,40|65|95,Medium,ASSUMED,Second source; qualification needed (ASSUMED)
+PM-TUBE-125-B,"Printed laminated tube, second converter",PM-alternate,each,N,Dry covered store,365,TBD,CAT-TUBE,N,100000,5000,24.5,20|24.5|30,30,20|30|45,Medium,ASSUMED,Second source (ASSUMED)
+MRO-FILL-NOZ,Filling nozzle and valve seal kit,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,2,1,24000.0,18000|24000|32000,60,30|60|90,High,ASSUMED,Linked to EQ-TFILL-01
+MRO-SEAL-JAW,Tube sealing jaw / hot-air heater set,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,85000.0,60000|85000|120000,75,45|75|120,High,ASSUMED,Linked to EQ-TFILL-01
+MRO-TUBE-CUP,Tube holder cups (set of 10),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,2,1,12000.0,9000|12000|16000,45,30|45|90,Medium,ASSUMED,Linked to EQ-TFILL-01
+MRO-SERVO,Servo motor and drive (filler),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,340000.0,250000|340000|480000,90,60|90|150,High,ASSUMED,Linked to EQ-TFILL-01
+MRO-PLC-CARD,PLC I/O card (filler / cartoner),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,65000.0,45000|65000|95000,100,60|100|160,High,ASSUMED,Linked to EQ-TFILL-01
+MRO-VMIX-SEAL,"Mechanical seal, vacuum mixer",MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,75000.0,55000|75000|105000,75,45|75|120,High,ASSUMED,Linked to EQ-VMIX-01
+MRO-GEARBOX-OIL,"Gearbox oil, 20 L",MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,18000.0,14000|18000|24000,14,10|14|25,Low,ASSUMED,Linked to EQ-VMIX-01
+MRO-VAC-OIL,"Vacuum pump oil, 20 L",MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,21000.0,16000|21000|28000,14,10|14|25,Medium,ASSUMED,Linked to EQ-VACPUMP-01
+MRO-VAC-VANE,Vacuum pump vane set,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,42000.0,30000|42000|60000,60,30|60|90,High,ASSUMED,Linked to EQ-VACPUMP-01
+MRO-PUMP-ROTOR,Lobe pump rotor and seal kit,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,95000.0,70000|95000|135000,75,45|75|120,High,ASSUMED,Linked to EQ-HOLD-01
+MRO-CART-CUPS,Cartoner suction cups (set),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,4,1,10000.0,7000|10000|14000,30,14|30|60,Medium,ASSUMED,Linked to EQ-CARTON-01
+MRO-CART-BELT,Cartoner feed belt,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,16000.0,12000|16000|22000,30,14|30|60,Medium,ASSUMED,Linked to EQ-CARTON-01
+MRO-CASE-BELT,Case packer belt set,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,1,1,20000.0,15000|20000|28000,30,14|30|60,Medium,ASSUMED,Linked to EQ-CASEP-01
+MRO-GLUE-NOZ,Case sealer / glue nozzle,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,4,1,7000.0,5000|7000|10000,21,10|21|45,Low,ASSUMED,Linked to EQ-CASEP-01
+MRO-INK-HEAD,Inkjet print head,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,1,1,125000.0,90000|125000|170000,60,30|60|100,Medium,ASSUMED,Linked to EQ-CODER-01
+MRO-RO-MEMB,RO membrane element,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-OEM,Y,2,1,110000.0,80000|110000|150000,60,30|60|90,Medium,ASSUMED,Linked to EQ-RO-01
+MRO-RO-FILT,RO cartridge filter,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,20,1,3500.0,2500|3500|5000,14,7|14|30,Low,ASSUMED,Linked to EQ-RO-01
+MRO-STEAM-TRAP,Steam trap,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,9000.0,6000|9000|13000,21,7|21|45,Low,ASSUMED,Linked to EQ-STEAM-01
+MRO-AIR-FILT,Compressed-air filter element,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,12000.0,8000|12000|17000,30,14|30|60,Low,ASSUMED,Linked to EQ-COMP-01
+MRO-BEARING,Bearing set (mixer and filler drives),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,18000.0,12000|18000|26000,14,7|14|45,Medium,ASSUMED,Linked to EQ-VMIX-01
+MRO-PHOTO,Photo-electric sensor (line),MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,5,1,8000.0,5500|8000|11500,30,14|30|60,Medium,ASSUMED,Linked to EQ-CARTON-01
+MRO-CHILL-FILT,Chiller strainer / filter,MRO spare,each,N,Spares store,1825,TBD,CAT-MRO-LOCAL,N,2,1,10000.0,7000|10000|14000,30,14|30|60,Low,ASSUMED,Linked to EQ-CHILL-01
