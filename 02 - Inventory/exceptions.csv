@@ -1,0 +1,1205 @@
+date,key,exception_type,quantity,uom
+2023-10-16,DC-MUL,damage,67.88,tube
+2023-10-16,RM-SACCH,damage,2.1341786533885876,kg
+2023-10-28,RM-SACCH,damage,1.8383102223174501,kg
+2023-11-02,IC-INK-CODING,damage,49.84749473684199,ml
+2023-11-19,RM-SLS,damage,5.130295887539254,kg
+2023-11-20,IC-INK-CODING,damage,61.43201027368421,ml
+2023-11-23,DC-MUL,customer stockout,490.0,tube
+2023-11-24,DC-MUL,customer stockout,6667.0,tube
+2023-11-25,DC-ISB,customer stockout,2250.0,tube
+2023-11-27,DC-PEW,customer stockout,1527.0,tube
+2023-11-29,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2023-12-01,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2023-12-07,DC-PEW,customer stockout,3587.0,tube
+2023-12-07,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2023-12-08,DC-LHE,customer stockout,10460.0,tube
+2023-12-09,DC-LHE,customer stockout,17160.0,tube
+2023-12-12,DC-MUL,damage,19.726240000000004,tube
+2023-12-14,DC-LHE,customer stockout,9194.0,tube
+2023-12-14,DC-ISB,customer stockout,4580.0,tube
+2023-12-14,PM-TUBE-125,material availability constraint,20224.24242424115,each
+2023-12-14,IC-INK-CODING,material availability constraint,608.5847681683126,ml
+2023-12-15,DC-KHI,customer stockout,18544.0,tube
+2023-12-15,PM-TUBE-125,material availability constraint,81933.33333333206,each
+2023-12-15,IC-INK-CODING,material availability constraint,1894.732136589361,ml
+2023-12-16,PM-TUBE-125,material availability constraint,81933.33333333206,each
+2023-12-16,IC-INK-CODING,material availability constraint,1894.732136589361,ml
+2023-12-18,IC-INK-CODING,material availability constraint,1894.732136589361,ml
+2023-12-19,IC-INK-CODING,material availability constraint,1894.732136589361,ml
+2023-12-20,DC-PEW,customer stockout,2409.0,tube
+2023-12-20,IC-INK-CODING,material availability constraint,1894.732136589361,ml
+2023-12-21,DC-KHI,customer stockout,12650.0,tube
+2023-12-21,DC-MUL,customer stockout,254.0,tube
+2023-12-22,DC-KHI,customer stockout,24934.0,tube
+2023-12-22,DC-LHE,customer stockout,53.0,tube
+2023-12-22,DC-MUL,customer stockout,9242.0,tube
+2023-12-23,DC-LHE,customer stockout,14557.0,tube
+2023-12-23,DC-ISB,customer stockout,6015.0,tube
+2023-12-23,DC-MUL,customer stockout,7351.0,tube
+2023-12-24,DC-LHE,customer stockout,14246.0,tube
+2023-12-24,DC-ISB,customer stockout,8299.0,tube
+2023-12-24,DC-MUL,customer stockout,4429.0,tube
+2023-12-25,DC-ISB,customer stockout,6964.0,tube
+2023-12-25,DC-PEW,customer stockout,3954.0,tube
+2023-12-26,DC-KHI,customer stockout,3810.0,tube
+2023-12-27,DC-KHI,customer stockout,12799.0,tube
+2023-12-31,DC-PEW,damage,58.29,tube
+2024-01-01,RM-NAF,material availability constraint,9.350421062529549,kg
+2024-01-03,RM-NAF,material availability constraint,37.29632860823293,kg
+2024-01-04,RM-NAF,material availability constraint,37.29632860823293,kg
+2024-01-05,RM-NAF,material availability constraint,37.29632860823293,kg
+2024-01-06,RM-NAF,material availability constraint,37.29632860823293,kg
+2024-01-09,DC-KHI,customer stockout,11431.0,tube
+2024-01-09,DC-LHE,customer stockout,11236.0,tube
+2024-01-09,DC-ISB,customer stockout,3539.0,tube
+2024-01-09,DC-MUL,customer stockout,1047.0,tube
+2024-01-09,DC-PEW,customer stockout,421.0,tube
+2024-01-10,DC-KHI,customer stockout,13591.0,tube
+2024-01-10,DC-LHE,customer stockout,12893.0,tube
+2024-01-10,DC-ISB,customer stockout,6734.0,tube
+2024-01-10,DC-PEW,customer stockout,4884.0,tube
+2024-01-11,DC-ISB,customer stockout,9188.0,tube
+2024-01-12,DC-ISB,customer stockout,7802.0,tube
+2024-01-13,DC-ISB,customer stockout,6881.0,tube
+2024-01-21,RM-SLS,damage,4.861070748011774,kg
+2024-01-23,RM-SORB70,material availability constraint,287.9466721359222,kg
+2024-01-25,RM-SORB70,material availability constraint,5254.041406009365,kg
+2024-01-25,RM-SACCH,material availability constraint,7.828339574198942,kg
+2024-01-26,RM-SORB70,material availability constraint,5254.041406009365,kg
+2024-01-26,RM-SACCH,material availability constraint,7.828339574198942,kg
+2024-01-27,RM-SORB70,material availability constraint,5254.041406009365,kg
+2024-01-27,RM-SACCH,material availability constraint,7.828339574198942,kg
+2024-01-28,DC-KHI,customer stockout,4104.0,tube
+2024-01-28,DC-ISB,customer stockout,3324.0,tube
+2024-01-29,DC-KHI,customer stockout,3164.0,tube
+2024-01-29,RM-SORB70,material availability constraint,5254.041406009365,kg
+2024-01-29,RM-SACCH,material availability constraint,7.828339574198942,kg
+2024-01-30,DC-KHI,customer stockout,16319.0,tube
+2024-01-30,RM-SACCH,material availability constraint,7.828339574198942,kg
+2024-01-31,RM-SACCH,material availability constraint,29.159856970307757,kg
+2024-02-02,DC-ISB,customer stockout,3570.0,tube
+2024-02-03,DC-ISB,customer stockout,6043.0,tube
+2024-02-03,DC-MUL,customer stockout,1327.0,tube
+2024-02-04,DC-KHI,customer stockout,781.0,tube
+2024-02-04,DC-ISB,customer stockout,5866.0,tube
+2024-02-04,DC-MUL,customer stockout,4151.0,tube
+2024-02-04,DC-PEW,customer stockout,1063.0,tube
+2024-02-05,DC-ISB,customer stockout,8594.0,tube
+2024-02-08,DC-KHI,customer stockout,2133.0,tube
+2024-02-08,PM-CAP,material availability constraint,29716.984924622928,each
+2024-02-20,DC-KHI,customer stockout,2072.0,tube
+2024-02-20,DC-MUL,customer stockout,1238.0,tube
+2024-02-21,DC-KHI,customer stockout,17468.0,tube
+2024-03-02,DC-LHE,customer stockout,2111.0,tube
+2024-03-05,RM-SORB70,damage,148.61049410316974,kg
+2024-03-07,DC-LHE,customer stockout,7534.0,tube
+2024-03-08,DC-ISB,customer stockout,9563.0,tube
+2024-03-08,PM-SHIPPER-72,material availability constraint,799.1066443325101,each
+2024-03-09,PM-SHIPPER-72,material availability constraint,1256.2814070351722,each
+2024-03-11,DC-MUL,customer stockout,1097.0,tube
+2024-03-11,DC-PEW,customer stockout,2115.0,tube
+2024-03-12,DC-LHE,customer stockout,1395.0,tube
+2024-03-13,DC-LHE,customer stockout,14651.0,tube
+2024-03-14,RM-FLAV-RG,material availability constraint,40.52231292500187,kg
+2024-03-15,RM-FLAV-RG,material availability constraint,140.81482993180228,kg
+2024-03-16,DC-KHI,customer stockout,13001.0,tube
+2024-03-16,RM-FLAV-RG,material availability constraint,140.81482993180228,kg
+2024-03-20,DC-PEW,customer stockout,2639.0,tube
+2024-03-21,DC-KHI,customer stockout,11749.0,tube
+2024-03-21,DC-LHE,customer stockout,14585.0,tube
+2024-03-21,DC-PEW,customer stockout,5157.0,tube
+2024-03-22,DC-KHI,customer stockout,22955.0,tube
+2024-03-22,DC-PEW,customer stockout,6193.0,tube
+2024-03-23,DC-PEW,customer stockout,5969.0,tube
+2024-03-24,DC-MUL,customer stockout,4967.0,tube
+2024-03-24,DC-PEW,customer stockout,4990.0,tube
+2024-03-26,DC-ISB,customer stockout,4275.0,tube
+2024-03-27,DC-KHI,customer stockout,13259.0,tube
+2024-03-28,DC-KHI,customer stockout,23248.0,tube
+2024-03-28,PM-SHIPPER-72,damage,29.08486878838645,each
+2024-04-02,PM-CARTON-IN,material availability constraint,50909.492385784164,each
+2024-04-02,PM-TAPE,material availability constraint,2370.158730158728,m
+2024-04-03,PM-CARTON-IN,material availability constraint,91370.40609136791,each
+2024-04-04,PM-CARTON-IN,material availability constraint,91370.40609136791,each
+2024-04-04,PM-LABEL-CASE,damage,11.182479061977222,each
+2024-04-05,PM-CARTON-IN,material availability constraint,91370.40609136791,each
+2024-04-06,PM-CARTON-IN,material availability constraint,91370.40609136791,each
+2024-04-07,DC-KHI,customer stockout,4941.0,tube
+2024-04-07,DC-MUL,customer stockout,1092.0,tube
+2024-04-07,DC-PEW,customer stockout,2572.0,tube
+2024-04-08,DC-KHI,customer stockout,11492.0,tube
+2024-04-08,DC-MUL,customer stockout,5193.0,tube
+2024-04-08,DC-PEW,customer stockout,4035.0,tube
+2024-04-09,DC-KHI,customer stockout,12938.0,tube
+2024-04-09,DC-MUL,customer stockout,5138.0,tube
+2024-04-09,DC-PEW,customer stockout,3442.0,tube
+2024-04-10,DC-KHI,customer stockout,12957.0,tube
+2024-04-10,DC-MUL,customer stockout,4732.0,tube
+2024-04-11,DC-LHE,customer stockout,233.0,tube
+2024-04-11,DC-ISB,customer stockout,4085.0,tube
+2024-04-11,DC-MUL,customer stockout,5185.0,tube
+2024-04-12,DC-LHE,customer stockout,10191.0,tube
+2024-04-12,DC-ISB,customer stockout,8483.0,tube
+2024-04-13,DC-LHE,customer stockout,9148.0,tube
+2024-04-13,DC-ISB,customer stockout,5718.0,tube
+2024-04-14,DC-LHE,customer stockout,7340.0,tube
+2024-04-14,DC-ISB,customer stockout,4023.0,tube
+2024-04-23,DC-KHI,customer stockout,14770.0,tube
+2024-04-27,PM-CARTON-IN,material availability constraint,83946.5482233474,each
+2024-04-27,RM-FLAV-RG,material availability constraint,10.314285714045127,kg
+2024-04-29,PM-CARTON-IN,material availability constraint,91369.89847715451,each
+2024-04-29,RM-FLAV-RG,material availability constraint,21.754829931731933,kg
+2024-04-30,PM-CARTON-IN,material availability constraint,91369.89847715451,each
+2024-04-30,RM-FLAV-RG,material availability constraint,21.754829931731933,kg
+2024-05-01,PM-CARTON-IN,material availability constraint,91369.89847715451,each
+2024-05-01,RM-FLAV-RG,material availability constraint,21.754829931731933,kg
+2024-05-02,RM-FLAV-RG,material availability constraint,21.754829931731933,kg
+2024-05-04,DC-KHI,customer stockout,1236.0,tube
+2024-05-07,DC-LHE,customer stockout,7176.0,tube
+2024-05-07,DC-ISB,customer stockout,3170.0,tube
+2024-05-08,DC-LHE,customer stockout,12849.0,tube
+2024-05-08,DC-ISB,customer stockout,8098.0,tube
+2024-05-10,DC-KHI,customer stockout,5626.0,tube
+2024-05-14,RM-CRYSTAL,damage,1.0,kg
+2024-05-15,PM-SHIPPER-72,material availability constraint,845.4025683974207,each
+2024-05-16,PM-TUBE-125,material availability constraint,135.3535353528423,each
+2024-05-16,PM-SHIPPER-72,material availability constraint,1256.276381909424,each
+2024-05-17,PM-TUBE-125,material availability constraint,135.3535353528423,each
+2024-05-17,PM-SHIPPER-72,material availability constraint,1256.276381909424,each
+2024-05-18,PM-TUBE-125,material availability constraint,135.3535353528423,each
+2024-05-18,PM-SHIPPER-72,material availability constraint,1256.276381909424,each
+2024-05-20,DC-MUL,customer stockout,5091.0,tube
+2024-05-20,PM-TUBE-125,material availability constraint,135.3535353528423,each
+2024-05-21,PM-TUBE-125,material availability constraint,90909.09090909091,each
+2024-05-22,DC-KHI,customer stockout,19176.0,tube
+2024-05-23,DC-LHE,customer stockout,8010.0,tube
+2024-05-23,DC-ISB,customer stockout,10162.0,tube
+2024-05-24,DC-LHE,customer stockout,18430.0,tube
+2024-05-24,DC-MUL,customer stockout,1345.0,tube
+2024-05-26,DC-KHI,customer stockout,11881.0,tube
+2024-05-27,DC-ISB,customer stockout,7860.0,tube
+2024-05-30,DC-MUL,customer stockout,3897.0,tube
+2024-06-10,RM-SLS,material availability constraint,54.97917414493418,kg
+2024-06-11,RM-SLS,material availability constraint,175.48721255667124,kg
+2024-06-12,RM-SLS,material availability constraint,175.48721255667124,kg
+2024-06-13,DC-MUL,damage,34.650787520000016,tube
+2024-06-13,RM-SLS,material availability constraint,175.48721255667124,kg
+2024-06-14,RM-SLS,material availability constraint,175.48721255667124,kg
+2024-06-15,RM-SLS,material availability constraint,175.48721255667124,kg
+2024-06-16,DC-MUL,customer stockout,1871.0,tube
+2024-06-16,RM-SORB70,damage,98.60139182073789,kg
+2024-06-17,DC-MUL,customer stockout,6074.0,tube
+2024-06-18,DC-KHI,customer stockout,7889.0,tube
+2024-06-18,DC-MUL,customer stockout,6395.0,tube
+2024-06-19,DC-KHI,customer stockout,13210.0,tube
+2024-06-19,DC-MUL,customer stockout,6059.0,tube
+2024-06-19,DC-PEW,customer stockout,554.0,tube
+2024-06-20,DC-MUL,customer stockout,5524.0,tube
+2024-06-20,DC-PEW,customer stockout,3861.0,tube
+2024-06-21,DC-LHE,customer stockout,9768.0,tube
+2024-06-21,DC-ISB,customer stockout,1459.0,tube
+2024-06-22,DC-ISB,customer stockout,7217.0,tube
+2024-06-25,DC-KHI,customer stockout,1672.0,tube
+2024-06-25,RM-SILICA,material availability constraint,360.03589944005944,kg
+2024-06-27,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-06-28,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-06-29,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-07-01,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-07-02,DC-MUL,customer stockout,6541.0,tube
+2024-07-02,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-07-03,DC-KHI,customer stockout,16659.0,tube
+2024-07-03,DC-MUL,customer stockout,6068.0,tube
+2024-07-03,RM-SILICA,material availability constraint,2342.193671823204,kg
+2024-07-04,DC-KHI,customer stockout,17394.0,tube
+2024-07-04,DC-MUL,customer stockout,6062.0,tube
+2024-07-05,DC-KHI,customer stockout,18613.0,tube
+2024-07-05,DC-LHE,customer stockout,9242.0,tube
+2024-07-05,DC-MUL,customer stockout,8529.0,tube
+2024-07-06,DC-LHE,customer stockout,10867.0,tube
+2024-07-06,DC-MUL,customer stockout,6167.0,tube
+2024-07-07,DC-MUL,customer stockout,5250.0,tube
+2024-07-07,DC-PEW,customer stockout,235.0,tube
+2024-07-08,DC-PEW,customer stockout,4183.0,tube
+2024-07-09,DC-ISB,customer stockout,359.0,tube
+2024-07-09,DC-PEW,customer stockout,4545.0,tube
+2024-07-10,DC-PEW,customer stockout,4228.0,tube
+2024-07-10,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2024-07-12,DC-LHE,customer stockout,976.0,tube
+2024-07-14,RM-SACCH,damage,1.1316962453059367,kg
+2024-07-17,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2024-07-24,PM-STRETCH,damage,1.0,kg
+2024-07-25,IC-INK-CODING,material availability constraint,129.55318922020615,ml
+2024-08-01,RM-NAF,damage,1.1614510739520731,kg
+2024-08-08,IC-INK-CODING,damage,15.473693621559686,ml
+2024-08-10,PM-TUBE-125,damage,2651.8909090909124,each
+2024-08-14,PLANT-FG,damage,145.448,tube
+2024-08-16,DC-KHI,customer stockout,5556.0,tube
+2024-08-16,MRO-SEAL-JAW,MRO unmet requirement,1.0,each
+2024-08-28,PM-CARTON-IN,damage,1160.7424365482325,each
+2024-08-30,IC-INK-CODING,damage,57.75853570800092,ml
+2024-09-05,PM-SHIPPER-72,material availability constraint,305.4109436066042,each
+2024-09-09,PM-TAPE,material availability constraint,1152.9251700680106,m
+2024-09-10,PM-TAPE,material availability constraint,5102.018140589551,m
+2024-09-12,DC-MUL,customer stockout,1399.0,tube
+2024-09-12,RM-PEG12,material availability constraint,257.0083292347925,kg
+2024-09-13,DC-KHI,customer stockout,11541.0,tube
+2024-09-13,DC-ISB,customer stockout,10164.0,tube
+2024-09-13,DC-MUL,customer stockout,11337.0,tube
+2024-09-13,DC-PEW,customer stockout,3826.0,tube
+2024-09-13,RM-PEG12,material availability constraint,349.9198887381109,kg
+2024-09-14,DC-KHI,customer stockout,22055.0,tube
+2024-09-14,DC-MUL,customer stockout,8286.0,tube
+2024-09-14,DC-PEW,customer stockout,7104.0,tube
+2024-09-14,RM-PEG12,material availability constraint,349.9198887381109,kg
+2024-09-15,DC-KHI,customer stockout,15628.0,tube
+2024-09-15,DC-PEW,customer stockout,4892.0,tube
+2024-09-16,DC-KHI,customer stockout,16711.0,tube
+2024-09-16,DC-PEW,customer stockout,4796.0,tube
+2024-09-16,RM-PEG12,material availability constraint,349.9198887381109,kg
+2024-09-17,DC-KHI,customer stockout,16729.0,tube
+2024-09-17,RM-PEG12,material availability constraint,349.9198887381109,kg
+2024-09-18,DC-KHI,customer stockout,14713.0,tube
+2024-09-18,DC-ISB,customer stockout,621.0,tube
+2024-09-18,DC-MUL,customer stockout,2531.0,tube
+2024-09-19,DC-KHI,customer stockout,15463.0,tube
+2024-09-19,DC-ISB,customer stockout,7061.0,tube
+2024-09-19,DC-MUL,customer stockout,5144.0,tube
+2024-09-20,DC-KHI,customer stockout,17196.0,tube
+2024-09-20,DC-LHE,customer stockout,13636.0,tube
+2024-09-20,DC-ISB,customer stockout,7615.0,tube
+2024-09-20,DC-MUL,customer stockout,7881.0,tube
+2024-09-21,DC-KHI,customer stockout,12978.0,tube
+2024-09-21,DC-LHE,customer stockout,10092.0,tube
+2024-09-21,DC-ISB,customer stockout,5517.0,tube
+2024-09-21,DC-MUL,customer stockout,6055.0,tube
+2024-09-22,DC-LHE,customer stockout,8483.0,tube
+2024-09-22,DC-ISB,customer stockout,6808.0,tube
+2024-09-22,DC-MUL,customer stockout,4370.0,tube
+2024-09-22,DC-PEW,customer stockout,2153.0,tube
+2024-09-23,DC-ISB,customer stockout,8290.0,tube
+2024-09-23,DC-PEW,customer stockout,4441.0,tube
+2024-09-23,PM-CAP,material availability constraint,78800.4020100495,each
+2024-09-24,PM-CAP,material availability constraint,90451.65829145652,each
+2024-09-24,PM-LABEL-CASE,material availability constraint,126.16852037898934,each
+2024-09-25,PM-CAP,material availability constraint,90451.65829145652,each
+2024-09-26,MRO-VMIX-SEAL,MRO unmet requirement,1.0,each
+2024-09-27,DC-KHI,customer stockout,7289.0,tube
+2024-09-28,DC-KHI,customer stockout,14194.0,tube
+2024-09-29,DC-KHI,customer stockout,11129.0,tube
+2024-09-30,DC-KHI,customer stockout,15373.0,tube
+2024-10-01,RM-CRYSTAL,material availability constraint,7.453809523378538,kg
+2024-10-16,DC-KHI,customer stockout,20049.0,tube
+2024-10-17,PM-STRETCH,material availability constraint,1.4186507936506931,kg
+2024-10-18,DC-LHE,customer stockout,4101.0,tube
+2024-10-18,DC-ISB,customer stockout,1688.0,tube
+2024-10-19,DC-LHE,customer stockout,21141.0,tube
+2024-10-19,DC-ISB,customer stockout,11099.0,tube
+2024-10-20,DC-ISB,customer stockout,7449.0,tube
+2024-10-21,PM-SHIPPER-72,material availability constraint,1188.6605248460512,each
+2024-10-21,IC-INK-CODING,material availability constraint,1319.45910276,ml
+2024-10-22,IC-INK-CODING,material availability constraint,1421.4380501284206,ml
+2024-10-23,DC-PEW,customer stockout,3561.0,tube
+2024-10-23,IC-INK-CODING,material availability constraint,1894.7222606547348,ml
+2024-10-25,PM-CARTON-IN,material availability constraint,72460.59015227902,each
+2024-10-27,DC-MUL,customer stockout,1899.0,tube
+2024-10-28,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2024-10-29,RM-CMC,material availability constraint,90.0409922051173,kg
+2024-10-30,RM-CMC,material availability constraint,105.08049430746507,kg
+2024-10-31,RM-CMC,material availability constraint,105.08049430746507,kg
+2024-11-02,DC-MUL,customer stockout,4187.0,tube
+2024-11-02,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2024-11-03,DC-MUL,customer stockout,3784.0,tube
+2024-11-04,DC-KHI,customer stockout,16590.0,tube
+2024-11-04,DC-LHE,customer stockout,4956.0,tube
+2024-11-04,DC-ISB,customer stockout,79.0,tube
+2024-11-05,DC-KHI,customer stockout,10837.0,tube
+2024-11-05,DC-LHE,customer stockout,16043.0,tube
+2024-11-05,DC-ISB,customer stockout,10005.0,tube
+2024-11-06,DC-KHI,customer stockout,27635.0,tube
+2024-11-06,DC-ISB,customer stockout,10798.0,tube
+2024-11-07,DC-PEW,customer stockout,2076.0,tube
+2024-11-08,DC-PEW,customer stockout,7054.0,tube
+2024-11-09,DC-PEW,customer stockout,6644.0,tube
+2024-11-11,DC-MUL,customer stockout,4582.0,tube
+2024-11-11,PM-SHIPPER-72,material availability constraint,572.6917922943642,each
+2024-11-13,PM-SHIPPER-72,material availability constraint,1256.2763819091024,each
+2024-11-14,PM-SHIPPER-72,material availability constraint,1256.2763819091024,each
+2024-11-17,MRO-VMIX-SEAL,MRO unmet requirement,1.0,each
+2024-11-18,DC-MUL,customer stockout,6578.0,tube
+2024-11-19,DC-MUL,customer stockout,5398.0,tube
+2024-11-19,RM-SLS,material availability constraint,121.00468434874847,kg
+2024-11-20,RM-SLS,material availability constraint,175.48805262052747,kg
+2024-11-21,RM-SORB70,damage,200.09258094561986,kg
+2024-11-21,RM-SLS,material availability constraint,175.48805262052747,kg
+2024-11-22,RM-SLS,material availability constraint,175.48805262052747,kg
+2024-11-23,MRO-VMIX-SEAL,MRO unmet requirement,1.0,each
+2024-11-25,DC-MUL,customer stockout,377.0,tube
+2024-11-26,DC-MUL,customer stockout,6147.0,tube
+2024-11-26,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2024-11-27,DC-KHI,customer stockout,14885.0,tube
+2024-11-27,DC-MUL,customer stockout,6596.0,tube
+2024-11-28,DC-MUL,customer stockout,6592.0,tube
+2024-11-29,DC-ISB,customer stockout,6461.0,tube
+2024-11-29,RM-SILICA,material availability constraint,530.4717330474759,kg
+2024-11-29,RM-NAF,damage,1.720884087202356,kg
+2024-11-30,DC-ISB,customer stockout,6293.0,tube
+2024-11-30,RM-SILICA,material availability constraint,2342.1949061876976,kg
+2024-12-01,DC-ISB,customer stockout,5213.0,tube
+2024-12-02,RM-SILICA,material availability constraint,2342.1949061876976,kg
+2024-12-03,DC-PEW,customer stockout,5287.0,tube
+2024-12-05,DC-KHI,customer stockout,3316.0,tube
+2024-12-06,DC-LHE,customer stockout,8057.0,tube
+2024-12-06,PM-TUBE-125,material availability constraint,25148.860606059025,each
+2024-12-06,PM-SHIPPER-72,material availability constraint,1180.8715801223518,each
+2024-12-07,PM-TUBE-125,material availability constraint,30605.42626262468,each
+2024-12-07,PM-SHIPPER-72,material availability constraint,1256.2763819090628,each
+2024-12-08,DC-PEW,customer stockout,3656.0,tube
+2024-12-09,DC-PEW,customer stockout,6881.0,tube
+2024-12-10,DC-ISB,customer stockout,9733.0,tube
+2024-12-11,DC-LHE,customer stockout,13051.0,tube
+2024-12-11,DC-ISB,customer stockout,7920.0,tube
+2024-12-11,DC-MUL,customer stockout,837.0,tube
+2024-12-11,PM-TUBE-125,damage,1266.9709656565688,each
+2024-12-12,DC-KHI,customer stockout,10935.0,tube
+2024-12-12,DC-LHE,customer stockout,13606.0,tube
+2024-12-12,DC-ISB,customer stockout,8060.0,tube
+2024-12-12,DC-MUL,customer stockout,7825.0,tube
+2024-12-14,DC-PEW,customer stockout,2904.0,tube
+2024-12-15,DC-PEW,customer stockout,3818.0,tube
+2024-12-17,DC-LHE,customer stockout,8992.0,tube
+2024-12-18,PM-STRETCH,material availability constraint,6.261621315192758,kg
+2024-12-19,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2024-12-21,DC-KHI,customer stockout,5945.0,tube
+2024-12-24,DC-PEW,customer stockout,1850.0,tube
+2024-12-25,PM-TUBE-125,material availability constraint,23524.92248080671,each
+2024-12-25,PM-LABEL-CASE,material availability constraint,962.628598547428,each
+2024-12-26,PM-TUBE-125,material availability constraint,44774.41743030166,each
+2024-12-26,PM-LABEL-CASE,material availability constraint,1256.2773981007495,each
+2024-12-27,DC-LHE,customer stockout,5152.0,tube
+2024-12-27,PM-TUBE-125,material availability constraint,44774.41743030166,each
+2024-12-28,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2024-12-28,PM-CARTON-IN,material availability constraint,31696.630761415232,each
+2024-12-30,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2024-12-30,PM-CARTON-IN,material availability constraint,31696.630761415232,each
+2024-12-31,DC-KHI,customer stockout,5556.0,tube
+2024-12-31,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-01,DC-KHI,customer stockout,14695.0,tube
+2025-01-01,DC-MUL,customer stockout,642.0,tube
+2025-01-01,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-01,IC-INK-CODING,damage,39.924871268164665,ml
+2025-01-02,DC-KHI,customer stockout,14758.0,tube
+2025-01-02,DC-MUL,customer stockout,4606.0,tube
+2025-01-02,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-03,DC-KHI,customer stockout,15200.0,tube
+2025-01-03,DC-MUL,customer stockout,6081.0,tube
+2025-01-03,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-04,DC-KHI,customer stockout,12523.0,tube
+2025-01-04,DC-MUL,customer stockout,5061.0,tube
+2025-01-04,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-05,DC-KHI,customer stockout,10646.0,tube
+2025-01-05,DC-LHE,customer stockout,4921.0,tube
+2025-01-05,DC-MUL,customer stockout,4774.0,tube
+2025-01-06,DC-KHI,customer stockout,15522.0,tube
+2025-01-06,DC-LHE,customer stockout,10625.0,tube
+2025-01-06,DC-ISB,customer stockout,696.0,tube
+2025-01-06,DC-MUL,customer stockout,4709.0,tube
+2025-01-06,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-07,DC-KHI,customer stockout,17317.0,tube
+2025-01-07,DC-LHE,customer stockout,11304.0,tube
+2025-01-07,DC-ISB,customer stockout,7080.0,tube
+2025-01-07,DC-MUL,customer stockout,6775.0,tube
+2025-01-07,PM-TUBE-125,material availability constraint,90908.7608646451,each
+2025-01-08,DC-KHI,customer stockout,13449.0,tube
+2025-01-08,DC-LHE,customer stockout,11902.0,tube
+2025-01-08,DC-ISB,customer stockout,6854.0,tube
+2025-01-08,DC-MUL,customer stockout,5653.0,tube
+2025-01-09,DC-KHI,customer stockout,15816.0,tube
+2025-01-09,DC-LHE,customer stockout,12191.0,tube
+2025-01-09,DC-ISB,customer stockout,7710.0,tube
+2025-01-09,DC-MUL,customer stockout,6143.0,tube
+2025-01-10,DC-ISB,customer stockout,7384.0,tube
+2025-01-10,DC-MUL,customer stockout,6225.0,tube
+2025-01-10,DC-PEW,customer stockout,2418.0,tube
+2025-01-11,DC-KHI,customer stockout,7823.0,tube
+2025-01-11,DC-ISB,customer stockout,7485.0,tube
+2025-01-11,DC-PEW,customer stockout,3650.0,tube
+2025-01-12,DC-ISB,customer stockout,5554.0,tube
+2025-01-12,DC-PEW,customer stockout,3830.0,tube
+2025-01-13,DC-LHE,customer stockout,12354.0,tube
+2025-01-13,DC-PEW,customer stockout,4671.0,tube
+2025-01-14,DC-PEW,customer stockout,5716.0,tube
+2025-01-15,DC-PEW,customer stockout,4965.0,tube
+2025-01-16,DC-KHI,customer stockout,8885.0,tube
+2025-01-22,DC-KHI,customer stockout,2391.0,tube
+2025-01-23,DC-KHI,customer stockout,10822.0,tube
+2025-01-28,PM-TAPE,material availability constraint,5100.884353741434,m
+2025-01-29,DC-LHE,customer stockout,3441.0,tube
+2025-01-29,PM-TAPE,material availability constraint,5102.018140589506,m
+2025-01-30,PM-TAPE,material availability constraint,5102.018140589506,m
+2025-01-31,DC-MUL,customer stockout,697.0,tube
+2025-01-31,PM-TAPE,material availability constraint,5102.018140589506,m
+2025-01-31,IC-INK-CODING,damage,36.37049520983903,ml
+2025-02-01,DC-MUL,customer stockout,3967.0,tube
+2025-02-01,DC-PEW,customer stockout,5108.0,tube
+2025-02-02,DC-KHI,customer stockout,11944.0,tube
+2025-02-02,DC-MUL,customer stockout,6904.0,tube
+2025-02-02,DC-PEW,customer stockout,4952.0,tube
+2025-02-03,DC-KHI,customer stockout,23722.0,tube
+2025-02-03,DC-LHE,customer stockout,18394.0,tube
+2025-02-03,DC-MUL,customer stockout,9706.0,tube
+2025-02-03,DC-PEW,customer stockout,8273.0,tube
+2025-02-03,RM-FLAV-RG,material availability constraint,23.27374149591185,kg
+2025-02-04,DC-LHE,customer stockout,17992.0,tube
+2025-02-04,DC-MUL,customer stockout,9357.0,tube
+2025-02-04,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-05,DC-KHI,customer stockout,3041.0,tube
+2025-02-05,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-06,DC-KHI,customer stockout,27773.0,tube
+2025-02-06,DC-ISB,customer stockout,3224.0,tube
+2025-02-06,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-07,DC-KHI,customer stockout,28111.0,tube
+2025-02-07,DC-ISB,customer stockout,12982.0,tube
+2025-02-07,DC-PEW,customer stockout,4601.0,tube
+2025-02-07,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-08,DC-KHI,customer stockout,20701.0,tube
+2025-02-08,DC-LHE,customer stockout,10011.0,tube
+2025-02-08,DC-ISB,customer stockout,10409.0,tube
+2025-02-08,DC-MUL,customer stockout,9704.0,tube
+2025-02-08,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-09,DC-KHI,customer stockout,15837.0,tube
+2025-02-09,DC-LHE,customer stockout,13619.0,tube
+2025-02-09,DC-ISB,customer stockout,7485.0,tube
+2025-02-09,DC-MUL,customer stockout,6090.0,tube
+2025-02-10,DC-KHI,customer stockout,19647.0,tube
+2025-02-10,DC-LHE,customer stockout,12292.0,tube
+2025-02-10,DC-ISB,customer stockout,7615.0,tube
+2025-02-10,DC-MUL,customer stockout,6824.0,tube
+2025-02-10,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-11,DC-KHI,customer stockout,19478.0,tube
+2025-02-11,DC-LHE,customer stockout,13223.0,tube
+2025-02-11,DC-ISB,customer stockout,8084.0,tube
+2025-02-11,DC-MUL,customer stockout,6214.0,tube
+2025-02-11,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-12,DC-KHI,customer stockout,18770.0,tube
+2025-02-12,DC-LHE,customer stockout,12530.0,tube
+2025-02-12,DC-ISB,customer stockout,8913.0,tube
+2025-02-12,DC-MUL,customer stockout,5830.0,tube
+2025-02-12,DC-PEW,customer stockout,1513.0,tube
+2025-02-12,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-13,DC-KHI,customer stockout,17097.0,tube
+2025-02-13,DC-LHE,customer stockout,11686.0,tube
+2025-02-13,DC-ISB,customer stockout,7905.0,tube
+2025-02-13,DC-MUL,customer stockout,6066.0,tube
+2025-02-13,DC-PEW,customer stockout,4513.0,tube
+2025-02-13,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-14,DC-KHI,customer stockout,17832.0,tube
+2025-02-14,DC-LHE,customer stockout,13943.0,tube
+2025-02-14,DC-ISB,customer stockout,8081.0,tube
+2025-02-14,DC-MUL,customer stockout,6529.0,tube
+2025-02-14,DC-PEW,customer stockout,5097.0,tube
+2025-02-14,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-15,DC-KHI,customer stockout,13592.0,tube
+2025-02-15,DC-LHE,customer stockout,11641.0,tube
+2025-02-15,DC-ISB,customer stockout,6310.0,tube
+2025-02-15,DC-MUL,customer stockout,7279.0,tube
+2025-02-15,DC-PEW,customer stockout,3725.0,tube
+2025-02-15,RM-FLAV-RG,material availability constraint,70.40809523740737,kg
+2025-02-15,MRO-VMIX-SEAL,MRO unmet requirement,1.0,each
+2025-02-16,DC-KHI,customer stockout,11343.0,tube
+2025-02-16,DC-LHE,customer stockout,8966.0,tube
+2025-02-16,DC-ISB,customer stockout,6834.0,tube
+2025-02-16,DC-MUL,customer stockout,3990.0,tube
+2025-02-16,DC-PEW,customer stockout,3663.0,tube
+2025-02-17,DC-KHI,customer stockout,15384.0,tube
+2025-02-17,DC-LHE,customer stockout,12415.0,tube
+2025-02-17,DC-ISB,customer stockout,8028.0,tube
+2025-02-17,DC-MUL,customer stockout,6310.0,tube
+2025-02-17,DC-PEW,customer stockout,4848.0,tube
+2025-02-17,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-18,DC-KHI,customer stockout,14840.0,tube
+2025-02-18,DC-LHE,customer stockout,13798.0,tube
+2025-02-18,DC-ISB,customer stockout,10734.0,tube
+2025-02-18,DC-MUL,customer stockout,6195.0,tube
+2025-02-18,DC-PEW,customer stockout,4639.0,tube
+2025-02-18,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-19,DC-KHI,customer stockout,13006.0,tube
+2025-02-19,DC-LHE,customer stockout,10937.0,tube
+2025-02-19,DC-ISB,customer stockout,6823.0,tube
+2025-02-19,DC-MUL,customer stockout,5386.0,tube
+2025-02-19,DC-PEW,customer stockout,4226.0,tube
+2025-02-19,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-20,DC-KHI,customer stockout,17927.0,tube
+2025-02-20,DC-LHE,customer stockout,13374.0,tube
+2025-02-20,DC-ISB,customer stockout,6792.0,tube
+2025-02-20,DC-MUL,customer stockout,5074.0,tube
+2025-02-20,DC-PEW,customer stockout,5100.0,tube
+2025-02-20,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-21,DC-KHI,customer stockout,15719.0,tube
+2025-02-21,DC-LHE,customer stockout,10872.0,tube
+2025-02-21,DC-ISB,customer stockout,7792.0,tube
+2025-02-21,DC-MUL,customer stockout,6645.0,tube
+2025-02-21,DC-PEW,customer stockout,3712.0,tube
+2025-02-21,RM-FLAV-RG,material availability constraint,140.81625850271186,kg
+2025-02-22,DC-KHI,customer stockout,12138.0,tube
+2025-02-22,DC-LHE,customer stockout,10383.0,tube
+2025-02-22,DC-ISB,customer stockout,6664.0,tube
+2025-02-22,DC-MUL,customer stockout,4809.0,tube
+2025-02-22,DC-PEW,customer stockout,3653.0,tube
+2025-02-23,DC-KHI,customer stockout,11909.0,tube
+2025-02-23,DC-LHE,customer stockout,8270.0,tube
+2025-02-23,DC-ISB,customer stockout,5541.0,tube
+2025-02-23,DC-MUL,customer stockout,3756.0,tube
+2025-02-23,DC-PEW,customer stockout,2835.0,tube
+2025-02-24,DC-LHE,customer stockout,17587.0,tube
+2025-02-24,DC-ISB,customer stockout,9353.0,tube
+2025-02-24,DC-MUL,customer stockout,6710.0,tube
+2025-02-24,DC-PEW,customer stockout,6273.0,tube
+2025-02-25,DC-LHE,customer stockout,14805.0,tube
+2025-02-25,DC-ISB,customer stockout,7602.0,tube
+2025-02-25,DC-PEW,customer stockout,5320.0,tube
+2025-02-26,DC-KHI,customer stockout,14467.0,tube
+2025-02-26,DC-LHE,customer stockout,11750.0,tube
+2025-02-26,DC-ISB,customer stockout,8849.0,tube
+2025-02-26,DC-PEW,customer stockout,5960.0,tube
+2025-02-27,DC-KHI,customer stockout,17454.0,tube
+2025-02-27,DC-LHE,customer stockout,3324.0,tube
+2025-02-27,DC-ISB,customer stockout,8587.0,tube
+2025-02-27,DC-PEW,customer stockout,6086.0,tube
+2025-02-28,DC-KHI,customer stockout,19037.0,tube
+2025-02-28,DC-LHE,customer stockout,14745.0,tube
+2025-02-28,DC-ISB,customer stockout,9461.0,tube
+2025-02-28,DC-PEW,customer stockout,5046.0,tube
+2025-03-01,DC-KHI,customer stockout,16385.0,tube
+2025-03-01,DC-PEW,customer stockout,5055.0,tube
+2025-03-02,DC-PEW,customer stockout,4357.0,tube
+2025-03-03,DC-PEW,customer stockout,5583.0,tube
+2025-03-05,PM-SHIPPER-72,material availability constraint,203.94528196478086,each
+2025-03-06,PM-SHIPPER-72,material availability constraint,1256.276381908943,each
+2025-03-11,DC-MUL,customer stockout,1043.0,tube
+2025-03-22,DC-MUL,customer stockout,1129.0,tube
+2025-03-25,DC-LHE,damage,46.114000000000004,tube
+2025-03-25,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-03-28,DC-PEW,customer stockout,437.0,tube
+2025-03-29,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-04-16,DC-LHE,customer stockout,6941.0,tube
+2025-04-17,PM-CARTON-IN,material availability constraint,17771.75766496733,each
+2025-04-21,DC-MUL,customer stockout,1273.0,tube
+2025-04-22,DC-PEW,customer stockout,937.0,tube
+2025-04-22,PM-LABEL-CASE,material availability constraint,911.5119039632107,each
+2025-04-22,RM-FLAV-RG,material availability constraint,82.91210884273806,kg
+2025-04-23,PM-LABEL-CASE,material availability constraint,1256.277398100563,each
+2025-04-24,DC-ISB,customer stockout,222.0,tube
+2025-04-25,DC-ISB,customer stockout,10836.0,tube
+2025-04-25,DC-MUL,customer stockout,2356.0,tube
+2025-04-26,DC-PEW,customer stockout,1007.0,tube
+2025-04-29,RM-SILICA,material availability constraint,1096.3686018754106,kg
+2025-04-30,DC-MUL,customer stockout,3.0,tube
+2025-04-30,RM-SILICA,material availability constraint,2342.188528636436,kg
+2025-05-06,PM-TUBE-125,material availability constraint,21310.781066665484,each
+2025-05-07,PM-TUBE-125,material availability constraint,90908.76086464529,each
+2025-05-08,PM-TUBE-125,material availability constraint,90908.76086464529,each
+2025-05-08,RM-CRYSTAL,damage,1.0,kg
+2025-05-10,RM-CRYSTAL,material availability constraint,6.910986393816103,kg
+2025-05-17,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-05-22,DC-LHE,customer stockout,6101.0,tube
+2025-05-24,DC-PEW,customer stockout,3066.0,tube
+2025-05-27,DC-LHE,customer stockout,6821.0,tube
+2025-05-27,DC-MUL,customer stockout,3911.0,tube
+2025-05-28,IC-INK-CODING,material availability constraint,1783.9860481847027,ml
+2025-05-29,IC-INK-CODING,material availability constraint,1894.7228902899656,ml
+2025-05-30,IC-INK-CODING,material availability constraint,1894.7228902899656,ml
+2025-05-31,DC-KHI,customer stockout,8775.0,tube
+2025-05-31,IC-INK-CODING,material availability constraint,1894.7228902899656,ml
+2025-06-01,DC-KHI,customer stockout,13575.0,tube
+2025-06-01,DC-MUL,customer stockout,2196.0,tube
+2025-06-01,PM-CAP,damage,1401.6594974874413,each
+2025-06-01,RM-CMC,damage,3.1436804502128095,kg
+2025-06-02,DC-KHI,customer stockout,25700.0,tube
+2025-06-02,DC-MUL,customer stockout,10211.0,tube
+2025-06-03,DC-KHI,customer stockout,23700.0,tube
+2025-06-03,DC-MUL,customer stockout,9190.0,tube
+2025-06-04,DC-MUL,customer stockout,8177.0,tube
+2025-06-05,DC-MUL,customer stockout,8329.0,tube
+2025-06-05,RM-FLAV-RG,material availability constraint,21.582108842665434,kg
+2025-06-06,DC-ISB,customer stockout,5909.0,tube
+2025-06-06,DC-PEW,customer stockout,2385.0,tube
+2025-06-06,RM-FLAV-RG,material availability constraint,140.8159863936831,kg
+2025-06-07,DC-LHE,customer stockout,13465.0,tube
+2025-06-07,DC-ISB,customer stockout,8732.0,tube
+2025-06-07,DC-PEW,customer stockout,6598.0,tube
+2025-06-07,RM-FLAV-RG,material availability constraint,140.8159863936831,kg
+2025-06-08,DC-ISB,customer stockout,7590.0,tube
+2025-06-09,DC-PEW,customer stockout,3604.0,tube
+2025-06-10,DC-MUL,customer stockout,6432.0,tube
+2025-06-11,DC-KHI,customer stockout,744.0,tube
+2025-06-11,DC-LHE,customer stockout,20558.0,tube
+2025-06-11,DC-MUL,customer stockout,9444.0,tube
+2025-06-12,DC-KHI,customer stockout,5725.0,tube
+2025-06-12,DC-LHE,customer stockout,20404.0,tube
+2025-06-12,DC-MUL,customer stockout,8720.0,tube
+2025-06-13,DC-KHI,customer stockout,23142.0,tube
+2025-06-13,DC-PEW,customer stockout,2839.0,tube
+2025-06-14,DC-PEW,customer stockout,6224.0,tube
+2025-06-15,DC-PEW,customer stockout,5952.0,tube
+2025-06-16,DC-ISB,customer stockout,6314.0,tube
+2025-06-17,PM-SHIPPER-72,material availability constraint,460.1150195413534,each
+2025-06-17,IC-INK-CODING,material availability constraint,1446.4281534477905,ml
+2025-06-18,PM-SHIPPER-72,material availability constraint,757.3512004458751,each
+2025-06-18,IC-INK-CODING,material availability constraint,1894.7228902898942,ml
+2025-06-19,PM-SHIPPER-72,material availability constraint,757.3512004458751,each
+2025-06-19,IC-INK-CODING,material availability constraint,1894.7228902898942,ml
+2025-06-20,PM-SHIPPER-72,material availability constraint,757.3512004458751,each
+2025-06-20,IC-INK-CODING,material availability constraint,1894.7228902898942,ml
+2025-06-21,DC-KHI,customer stockout,9567.0,tube
+2025-06-22,DC-KHI,customer stockout,12998.0,tube
+2025-06-23,DC-KHI,customer stockout,13314.0,tube
+2025-06-23,PM-TAPE,material availability constraint,2212.392290249323,m
+2025-06-24,DC-KHI,customer stockout,13746.0,tube
+2025-06-24,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-06-25,DC-MUL,customer stockout,652.0,tube
+2025-06-25,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-06-26,DC-LHE,customer stockout,9619.0,tube
+2025-06-26,DC-ISB,customer stockout,4338.0,tube
+2025-06-26,DC-MUL,customer stockout,4843.0,tube
+2025-06-26,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-06-27,DC-LHE,customer stockout,13012.0,tube
+2025-06-27,DC-MUL,customer stockout,6021.0,tube
+2025-06-27,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-06-28,DC-LHE,customer stockout,2893.0,tube
+2025-06-28,DC-MUL,customer stockout,4799.0,tube
+2025-06-29,DC-LHE,customer stockout,9573.0,tube
+2025-06-29,DC-MUL,customer stockout,5485.0,tube
+2025-06-30,DC-KHI,customer stockout,326.0,tube
+2025-06-30,DC-LHE,customer stockout,16369.0,tube
+2025-06-30,DC-MUL,customer stockout,6358.0,tube
+2025-06-30,DC-PEW,customer stockout,1372.0,tube
+2025-07-01,DC-LHE,customer stockout,13475.0,tube
+2025-07-01,DC-PEW,customer stockout,4297.0,tube
+2025-07-02,DC-KHI,customer stockout,7506.0,tube
+2025-07-02,DC-LHE,customer stockout,13298.0,tube
+2025-07-02,DC-PEW,customer stockout,5391.0,tube
+2025-07-03,DC-KHI,customer stockout,13841.0,tube
+2025-07-03,DC-LHE,customer stockout,11779.0,tube
+2025-07-03,DC-ISB,customer stockout,7493.0,tube
+2025-07-03,DC-PEW,customer stockout,4322.0,tube
+2025-07-04,DC-ISB,customer stockout,7537.0,tube
+2025-07-04,DC-PEW,customer stockout,4844.0,tube
+2025-07-05,DC-PEW,customer stockout,3997.0,tube
+2025-07-07,DC-MUL,damage,65.72748594496001,tube
+2025-07-15,PM-STRETCH,material availability constraint,1.4224773242630295,kg
+2025-07-16,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2025-07-17,DC-MUL,customer stockout,8543.0,tube
+2025-07-17,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2025-07-18,DC-KHI,customer stockout,17058.0,tube
+2025-07-18,DC-ISB,damage,42.108000000000004,tube
+2025-07-18,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2025-07-20,DC-ISB,customer stockout,7266.0,tube
+2025-07-21,DC-ISB,customer stockout,9613.0,tube
+2025-07-22,DC-MUL,customer stockout,4012.0,tube
+2025-07-23,DC-MUL,customer stockout,7710.0,tube
+2025-07-24,DC-MUL,customer stockout,8030.0,tube
+2025-07-25,DC-MUL,customer stockout,8757.0,tube
+2025-07-25,DC-PEW,customer stockout,3749.0,tube
+2025-07-26,DC-PEW,customer stockout,168.0,tube
+2025-07-30,DC-MUL,customer stockout,989.0,tube
+2025-08-05,DC-MUL,customer stockout,3863.0,tube
+2025-08-05,PM-TAPE,material availability constraint,3008.9342403627015,m
+2025-08-06,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-08-07,DC-KHI,customer stockout,4739.0,tube
+2025-08-07,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-08-11,DC-MUL,customer stockout,775.0,tube
+2025-08-11,RM-CRYSTAL,material availability constraint,33.30513605353903,kg
+2025-08-12,RM-CRYSTAL,material availability constraint,35.20380952292662,kg
+2025-08-13,DC-KHI,customer stockout,15024.0,tube
+2025-08-13,DC-LHE,customer stockout,285.0,tube
+2025-08-13,RM-CRYSTAL,material availability constraint,35.20380952292662,kg
+2025-08-14,DC-LHE,customer stockout,14983.0,tube
+2025-08-14,RM-CRYSTAL,material availability constraint,35.20380952292662,kg
+2025-08-15,RM-CRYSTAL,material availability constraint,35.20380952292662,kg
+2025-08-16,DC-KHI,damage,41.944,tube
+2025-08-16,DC-MUL,customer stockout,5855.0,tube
+2025-08-16,RM-CRYSTAL,material availability constraint,35.20380952292662,kg
+2025-08-17,DC-KHI,customer stockout,12489.0,tube
+2025-08-17,DC-ISB,damage,58.077784,tube
+2025-08-17,DC-MUL,customer stockout,5646.0,tube
+2025-08-17,MRO-SEAL-JAW,MRO unmet requirement,1.0,each
+2025-08-18,DC-KHI,customer stockout,13906.0,tube
+2025-08-18,DC-MUL,customer stockout,6405.0,tube
+2025-08-19,DC-KHI,customer stockout,15349.0,tube
+2025-08-19,DC-LHE,customer stockout,191.0,tube
+2025-08-19,DC-MUL,customer stockout,7755.0,tube
+2025-08-20,DC-LHE,customer stockout,11820.0,tube
+2025-08-20,DC-ISB,customer stockout,4060.0,tube
+2025-08-20,DC-MUL,customer stockout,7425.0,tube
+2025-08-20,DC-PEW,customer stockout,1069.0,tube
+2025-08-21,DC-KHI,customer stockout,9736.0,tube
+2025-08-21,DC-LHE,customer stockout,13865.0,tube
+2025-08-21,DC-ISB,customer stockout,8231.0,tube
+2025-08-21,DC-PEW,customer stockout,5971.0,tube
+2025-08-22,DC-LHE,customer stockout,6851.0,tube
+2025-08-22,DC-ISB,customer stockout,8335.0,tube
+2025-08-22,DC-PEW,customer stockout,5271.0,tube
+2025-08-23,DC-ISB,customer stockout,6318.0,tube
+2025-08-23,DC-PEW,customer stockout,4082.0,tube
+2025-08-24,DC-PEW,customer stockout,3293.0,tube
+2025-08-26,DC-MUL,customer stockout,2600.0,tube
+2025-08-30,PM-TAPE,material availability constraint,4899.637188208506,m
+2025-08-31,RM-NAF,damage,1.2116233848331286,kg
+2025-08-31,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-09-01,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-09-01,PM-LABEL-CASE,damage,37.713324600784325,each
+2025-09-02,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-09-03,PM-TAPE,material availability constraint,2550.9977324261936,m
+2025-09-03,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-09-03,MRO-SERVO,MRO unmet requirement,1.0,each
+2025-09-04,PM-TAPE,material availability constraint,5102.018140589458,m
+2025-09-05,PM-TAPE,material availability constraint,2550.9977324261936,m
+2025-09-05,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-09-07,DC-MUL,customer stockout,3124.0,tube
+2025-09-08,DC-KHI,customer stockout,14054.0,tube
+2025-09-08,DC-MUL,customer stockout,6692.0,tube
+2025-09-09,DC-KHI,customer stockout,15289.0,tube
+2025-09-10,DC-KHI,customer stockout,15095.0,tube
+2025-09-10,DC-ISB,customer stockout,2750.0,tube
+2025-09-11,DC-ISB,customer stockout,3393.0,tube
+2025-09-14,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-09-16,DC-ISB,customer stockout,1443.0,tube
+2025-09-19,DC-LHE,customer stockout,2975.0,tube
+2025-09-20,MRO-SEAL-JAW,MRO unmet requirement,1.0,each
+2025-09-21,DC-KHI,customer stockout,65.0,tube
+2025-09-24,DC-LHE,customer stockout,730.0,tube
+2025-09-24,DC-MUL,customer stockout,679.0,tube
+2025-10-15,RM-SORB70,material availability constraint,3942.987832675536,kg
+2025-10-17,RM-CMC,damage,2.8033871094135656,kg
+2025-10-20,RM-FLAV-RG,material availability constraint,102.0357823118282,kg
+2025-10-21,DC-LHE,customer stockout,8261.0,tube
+2025-10-21,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-22,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-23,DC-PEW,customer stockout,909.0,tube
+2025-10-23,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-24,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-25,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-26,DC-MUL,customer stockout,2696.0,tube
+2025-10-27,DC-KHI,customer stockout,16577.0,tube
+2025-10-27,DC-LHE,customer stockout,2920.0,tube
+2025-10-27,DC-MUL,customer stockout,6381.0,tube
+2025-10-27,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-28,DC-KHI,customer stockout,16092.0,tube
+2025-10-28,DC-LHE,customer stockout,11874.0,tube
+2025-10-28,DC-MUL,customer stockout,6301.0,tube
+2025-10-28,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-29,DC-KHI,customer stockout,15958.0,tube
+2025-10-29,DC-LHE,customer stockout,11666.0,tube
+2025-10-29,DC-MUL,customer stockout,6388.0,tube
+2025-10-29,DC-PEW,customer stockout,4924.0,tube
+2025-10-29,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-30,DC-KHI,customer stockout,15702.0,tube
+2025-10-30,DC-LHE,customer stockout,12514.0,tube
+2025-10-30,DC-MUL,customer stockout,7378.0,tube
+2025-10-30,DC-PEW,customer stockout,4512.0,tube
+2025-10-30,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-10-31,DC-KHI,customer stockout,17887.0,tube
+2025-10-31,DC-LHE,customer stockout,15438.0,tube
+2025-10-31,DC-MUL,customer stockout,6613.0,tube
+2025-10-31,DC-PEW,customer stockout,5215.0,tube
+2025-10-31,RM-FLAV-RG,material availability constraint,140.81503401250757,kg
+2025-11-01,DC-KHI,customer stockout,12755.0,tube
+2025-11-01,DC-LHE,customer stockout,11906.0,tube
+2025-11-01,DC-ISB,customer stockout,3908.0,tube
+2025-11-01,DC-MUL,customer stockout,5991.0,tube
+2025-11-01,DC-PEW,customer stockout,3793.0,tube
+2025-11-02,DC-KHI,customer stockout,12466.0,tube
+2025-11-02,DC-LHE,customer stockout,11250.0,tube
+2025-11-02,DC-ISB,customer stockout,7156.0,tube
+2025-11-02,DC-MUL,customer stockout,5335.0,tube
+2025-11-02,DC-PEW,customer stockout,3332.0,tube
+2025-11-03,DC-KHI,customer stockout,18556.0,tube
+2025-11-03,DC-LHE,customer stockout,17026.0,tube
+2025-11-03,DC-ISB,customer stockout,8049.0,tube
+2025-11-03,DC-MUL,customer stockout,7049.0,tube
+2025-11-03,DC-PEW,customer stockout,4961.0,tube
+2025-11-04,DC-KHI,customer stockout,17133.0,tube
+2025-11-04,DC-LHE,customer stockout,11391.0,tube
+2025-11-04,DC-ISB,customer stockout,7905.0,tube
+2025-11-04,DC-PEW,customer stockout,5888.0,tube
+2025-11-05,DC-KHI,customer stockout,13609.0,tube
+2025-11-05,DC-ISB,customer stockout,8706.0,tube
+2025-11-05,DC-PEW,customer stockout,4682.0,tube
+2025-11-06,DC-ISB,customer stockout,6429.0,tube
+2025-11-06,DC-PEW,customer stockout,4392.0,tube
+2025-11-07,DC-ISB,customer stockout,7848.0,tube
+2025-11-07,DC-PEW,customer stockout,5081.0,tube
+2025-11-08,DC-ISB,customer stockout,6797.0,tube
+2025-11-08,DC-PEW,customer stockout,4323.0,tube
+2025-11-09,DC-ISB,customer stockout,4572.0,tube
+2025-11-09,DC-PEW,customer stockout,3414.0,tube
+2025-11-10,PM-SHIPPER-72,material availability constraint,139.37241764273347,each
+2025-11-10,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-11-12,PM-SHIPPER-72,material availability constraint,628.1356783909173,each
+2025-11-12,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2025-11-18,DC-ISB,customer stockout,2873.0,tube
+2025-11-19,DC-KHI,customer stockout,5725.0,tube
+2025-11-19,DC-ISB,customer stockout,13553.0,tube
+2025-11-20,DC-KHI,customer stockout,20054.0,tube
+2025-11-22,DC-LHE,customer stockout,12989.0,tube
+2025-11-22,DC-PEW,customer stockout,5827.0,tube
+2025-11-23,DC-ISB,customer stockout,4307.0,tube
+2025-11-23,DC-PEW,customer stockout,6374.0,tube
+2025-11-24,PM-CAP,material availability constraint,40625.17708542477,each
+2025-11-24,PM-STRETCH,material availability constraint,1.2616213151927145,kg
+2025-11-25,PM-CAP,material availability constraint,90451.3077386911,each
+2025-11-26,PM-CAP,material availability constraint,90451.3077386911,each
+2025-11-27,PM-CAP,material availability constraint,90451.3077386911,each
+2025-11-30,DC-KHI,customer stockout,757.0,tube
+2025-12-01,DC-KHI,customer stockout,24897.0,tube
+2025-12-01,DC-MUL,customer stockout,4200.0,tube
+2025-12-02,DC-LHE,customer stockout,2885.0,tube
+2025-12-03,DC-LHE,customer stockout,15236.0,tube
+2025-12-03,DC-ISB,customer stockout,2035.0,tube
+2025-12-03,DC-PEW,customer stockout,1213.0,tube
+2025-12-04,DC-ISB,customer stockout,8649.0,tube
+2025-12-05,DC-KHI,customer stockout,309.0,tube
+2025-12-05,DC-ISB,customer stockout,10270.0,tube
+2025-12-05,PM-LABEL-CASE,material availability constraint,182.09792538096508,each
+2025-12-08,PM-LABEL-CASE,material availability constraint,1256.2743631252388,each
+2025-12-09,PM-LABEL-CASE,material availability constraint,1256.2743631252388,each
+2025-12-13,DC-LHE,customer stockout,4596.0,tube
+2025-12-15,DC-KHI,customer stockout,11814.0,tube
+2025-12-18,IC-INK-CODING,material availability constraint,0.7018376577370873,ml
+2025-12-19,DC-ISB,customer stockout,569.0,tube
+2025-12-19,PM-SHIPPER-72,material availability constraint,147.6359575644849,each
+2025-12-19,IC-INK-CODING,material availability constraint,1894.7228902893098,ml
+2025-12-19,RM-PEG12,damage,6.764410468406791,kg
+2025-12-21,RM-CRYSTAL,damage,1.103793911566774,kg
+2025-12-22,RM-SORB70,material availability constraint,2756.18994015146,kg
+2025-12-23,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-24,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-25,DC-MUL,customer stockout,3131.0,tube
+2025-12-25,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-26,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-27,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-28,DC-LHE,customer stockout,2040.0,tube
+2025-12-29,DC-LHE,customer stockout,11479.0,tube
+2025-12-29,DC-ISB,customer stockout,5036.0,tube
+2025-12-29,RM-SORB70,material availability constraint,5254.036289243859,kg
+2025-12-30,DC-KHI,customer stockout,13927.0,tube
+2025-12-30,DC-LHE,customer stockout,12310.0,tube
+2025-12-30,DC-ISB,customer stockout,8044.0,tube
+2025-12-30,DC-MUL,customer stockout,3901.0,tube
+2025-12-31,DC-KHI,customer stockout,16889.0,tube
+2025-12-31,DC-LHE,customer stockout,11841.0,tube
+2025-12-31,DC-ISB,customer stockout,8054.0,tube
+2025-12-31,DC-MUL,customer stockout,6140.0,tube
+2026-01-01,DC-KHI,customer stockout,15163.0,tube
+2026-01-01,DC-LHE,customer stockout,12690.0,tube
+2026-01-01,DC-ISB,customer stockout,9341.0,tube
+2026-01-01,DC-MUL,customer stockout,1489.0,tube
+2026-01-02,DC-LHE,customer stockout,13062.0,tube
+2026-01-02,DC-ISB,customer stockout,8275.0,tube
+2026-01-02,DC-MUL,customer stockout,6119.0,tube
+2026-01-02,DC-PEW,customer stockout,4510.0,tube
+2026-01-03,DC-ISB,customer stockout,6228.0,tube
+2026-01-03,DC-PEW,customer stockout,4888.0,tube
+2026-01-04,DC-PEW,customer stockout,4224.0,tube
+2026-01-05,DC-PEW,customer stockout,4716.0,tube
+2026-01-06,DC-PEW,customer stockout,4142.0,tube
+2026-01-06,RM-SORB70,damage,54.451162371773854,kg
+2026-01-07,DC-KHI,customer stockout,10226.0,tube
+2026-01-15,PM-CARTON-IN,material availability constraint,16851.960710648797,each
+2026-01-19,DC-LHE,customer stockout,942.0,tube
+2026-01-20,DC-LHE,customer stockout,21475.0,tube
+2026-01-24,DC-LHE,customer stockout,10802.0,tube
+2026-01-24,DC-ISB,customer stockout,851.0,tube
+2026-01-26,PM-STRETCH,material availability constraint,3.407596371882038,kg
+2026-01-27,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-01-27,IC-INK-CODING,damage,58.71164895626368,ml
+2026-01-28,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-01-29,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-01-30,DC-LHE,customer stockout,15417.0,tube
+2026-01-30,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-01-31,DC-KHI,customer stockout,17277.0,tube
+2026-01-31,DC-LHE,customer stockout,12713.0,tube
+2026-01-31,DC-MUL,customer stockout,1970.0,tube
+2026-01-31,DC-PEW,customer stockout,1670.0,tube
+2026-01-31,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-02-01,DC-KHI,customer stockout,14113.0,tube
+2026-02-01,DC-MUL,customer stockout,4658.0,tube
+2026-02-01,DC-PEW,customer stockout,4615.0,tube
+2026-02-02,DC-KHI,customer stockout,15235.0,tube
+2026-02-02,DC-ISB,customer stockout,1899.0,tube
+2026-02-02,DC-MUL,customer stockout,5883.0,tube
+2026-02-02,DC-PEW,customer stockout,5910.0,tube
+2026-02-03,DC-KHI,customer stockout,15673.0,tube
+2026-02-03,DC-ISB,customer stockout,7271.0,tube
+2026-02-03,DC-MUL,customer stockout,6392.0,tube
+2026-02-03,DC-PEW,customer stockout,5316.0,tube
+2026-02-04,DC-LHE,customer stockout,8168.0,tube
+2026-02-04,DC-ISB,customer stockout,8132.0,tube
+2026-02-04,DC-MUL,customer stockout,6372.0,tube
+2026-02-04,DC-PEW,customer stockout,5279.0,tube
+2026-02-05,DC-LHE,customer stockout,1189.0,tube
+2026-02-05,DC-ISB,customer stockout,8228.0,tube
+2026-02-05,DC-MUL,customer stockout,6690.0,tube
+2026-02-05,DC-PEW,customer stockout,5499.0,tube
+2026-02-06,DC-LHE,customer stockout,13060.0,tube
+2026-02-06,DC-PEW,customer stockout,4706.0,tube
+2026-02-07,DC-LHE,customer stockout,12115.0,tube
+2026-02-07,DC-PEW,customer stockout,4008.0,tube
+2026-02-13,DC-KHI,customer stockout,1537.0,tube
+2026-02-13,RM-CMC,material availability constraint,82.70130609734558,kg
+2026-02-14,DC-KHI,customer stockout,20276.0,tube
+2026-02-14,MRO-FILL-NOZ,MRO unmet requirement,1.0,each
+2026-02-19,DC-KHI,customer stockout,13598.0,tube
+2026-02-20,DC-LHE,customer stockout,1330.0,tube
+2026-02-21,DC-PEW,customer stockout,3458.0,tube
+2026-02-21,PM-CAP,material availability constraint,59684.473567836394,each
+2026-02-26,PM-SHIPPER-72,material availability constraint,622.2311557776541,each
+2026-02-27,PM-SHIPPER-72,material availability constraint,1256.2763819083054,each
+2026-02-28,RM-NAF,damage,1.6350095124285844,kg
+2026-03-02,MRO-SERVO,MRO unmet requirement,1.0,each
+2026-03-08,DC-PEW,customer stockout,2326.0,tube
+2026-03-09,PM-LABEL-CASE,material availability constraint,67.95778021048181,each
+2026-03-10,DC-ISB,customer stockout,4088.0,tube
+2026-03-10,PM-LABEL-CASE,material availability constraint,1256.274363125051,each
+2026-03-11,DC-ISB,customer stockout,8179.0,tube
+2026-03-11,PM-LABEL-CASE,material availability constraint,1256.274363125051,each
+2026-03-12,PM-LABEL-CASE,material availability constraint,1256.274363125051,each
+2026-03-13,PM-LABEL-CASE,material availability constraint,1256.274363125051,each
+2026-03-14,DC-KHI,customer stockout,13384.0,tube
+2026-03-14,PM-LABEL-CASE,material availability constraint,1256.274363125051,each
+2026-03-15,DC-KHI,customer stockout,16451.0,tube
+2026-03-16,DC-KHI,customer stockout,18146.0,tube
+2026-03-16,DC-LHE,customer stockout,10298.0,tube
+2026-03-17,DC-KHI,customer stockout,16446.0,tube
+2026-03-17,DC-LHE,customer stockout,14005.0,tube
+2026-03-17,DC-PEW,customer stockout,2888.0,tube
+2026-03-18,DC-LHE,customer stockout,12866.0,tube
+2026-03-18,DC-MUL,customer stockout,4016.0,tube
+2026-03-18,DC-PEW,customer stockout,4052.0,tube
+2026-03-19,DC-LHE,customer stockout,14896.0,tube
+2026-03-19,DC-MUL,customer stockout,5428.0,tube
+2026-03-19,DC-PEW,customer stockout,3991.0,tube
+2026-03-19,RM-SACCH,material availability constraint,21.343093557449542,kg
+2026-03-20,DC-MUL,customer stockout,6239.0,tube
+2026-03-20,DC-PEW,customer stockout,4282.0,tube
+2026-03-21,DC-ISB,customer stockout,4760.0,tube
+2026-03-22,DC-ISB,customer stockout,5071.0,tube
+2026-03-27,PM-STRETCH,material availability constraint,5.814980158730161,kg
+2026-03-28,PM-STRETCH,material availability constraint,6.377551020408164,kg
+2026-04-01,RM-CRYSTAL,material availability constraint,13.51767146136028,kg
+2026-04-02,RM-CRYSTAL,material availability constraint,35.203776903535264,kg
+2026-04-03,DC-MUL,customer stockout,920.0,tube
+2026-04-03,RM-CRYSTAL,material availability constraint,35.203776903535264,kg
+2026-04-04,RM-CRYSTAL,material availability constraint,35.203776903535264,kg
+2026-04-09,DC-LHE,customer stockout,9171.0,tube
+2026-04-09,DC-ISB,customer stockout,7761.0,tube
+2026-04-09,DC-MUL,customer stockout,2225.0,tube
+2026-04-10,DC-LHE,customer stockout,12312.0,tube
+2026-04-10,DC-ISB,customer stockout,7368.0,tube
+2026-04-11,PM-SHIPPER-72,material availability constraint,163.54885538673398,each
+2026-04-12,PM-CAP,damage,1393.9858267336742,each
+2026-04-13,DC-PEW,customer stockout,1709.0,tube
+2026-04-18,DC-LHE,customer stockout,7018.0,tube
+2026-04-22,RM-CRYSTAL,material availability constraint,17.865494590576816,kg
+2026-04-23,RM-CRYSTAL,material availability constraint,35.20389595111953,kg
+2026-04-29,DC-KHI,customer stockout,4922.0,tube
+2026-05-05,RM-SORB70,material availability constraint,2832.845825115285,kg
+2026-05-06,RM-SORB70,material availability constraint,5254.041035862898,kg
+2026-05-07,RM-SORB70,material availability constraint,5254.041035862898,kg
+2026-05-08,RM-SORB70,material availability constraint,5254.041035862898,kg
+2026-05-10,DC-KHI,customer stockout,6711.0,tube
+2026-05-14,DC-PEW,customer stockout,2588.0,tube
+2026-05-17,DC-ISB,customer stockout,2377.0,tube
+2026-05-26,DC-LHE,customer stockout,4472.0,tube
+2026-05-26,PM-CARTON-IN,material availability constraint,71025.56477156049,each
+2026-05-27,PM-CARTON-IN,material availability constraint,91369.7272081087,each
+2026-05-28,PM-CARTON-IN,material availability constraint,91369.7272081087,each
+2026-05-29,PM-CARTON-IN,material availability constraint,91369.7272081087,each
+2026-05-30,PM-CARTON-IN,material availability constraint,91369.7272081087,each
+2026-06-01,DC-KHI,customer stockout,12394.0,tube
+2026-06-03,DC-ISB,customer stockout,3991.0,tube
+2026-06-03,DC-MUL,customer stockout,5103.0,tube
+2026-06-04,DC-ISB,customer stockout,7230.0,tube
+2026-06-04,DC-MUL,customer stockout,6259.0,tube
+2026-06-05,DC-LHE,customer stockout,1078.0,tube
+2026-06-05,DC-ISB,customer stockout,7424.0,tube
+2026-06-05,DC-PEW,customer stockout,1836.0,tube
+2026-06-06,DC-LHE,customer stockout,10764.0,tube
+2026-06-06,DC-PEW,customer stockout,3440.0,tube
+2026-06-07,DC-LHE,customer stockout,725.0,tube
+2026-06-07,DC-PEW,customer stockout,3053.0,tube
+2026-06-10,RM-SILICA,material availability constraint,1978.268494896598,kg
+2026-06-11,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-12,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-13,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-15,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-16,DC-MUL,customer stockout,7673.0,tube
+2026-06-16,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-17,DC-KHI,customer stockout,5360.0,tube
+2026-06-17,DC-LHE,customer stockout,2741.0,tube
+2026-06-17,DC-MUL,customer stockout,7561.0,tube
+2026-06-17,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-18,DC-KHI,customer stockout,17545.0,tube
+2026-06-18,DC-LHE,customer stockout,14623.0,tube
+2026-06-18,DC-MUL,customer stockout,6675.0,tube
+2026-06-18,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-19,DC-KHI,customer stockout,19605.0,tube
+2026-06-19,DC-LHE,customer stockout,15705.0,tube
+2026-06-19,DC-MUL,customer stockout,8098.0,tube
+2026-06-19,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-20,DC-KHI,customer stockout,16741.0,tube
+2026-06-20,DC-LHE,customer stockout,12445.0,tube
+2026-06-20,DC-MUL,customer stockout,6534.0,tube
+2026-06-20,DC-PEW,customer stockout,3415.0,tube
+2026-06-20,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-21,DC-KHI,customer stockout,13991.0,tube
+2026-06-21,DC-LHE,customer stockout,10443.0,tube
+2026-06-21,DC-ISB,customer stockout,1425.0,tube
+2026-06-21,DC-MUL,customer stockout,5256.0,tube
+2026-06-21,DC-PEW,customer stockout,4027.0,tube
+2026-06-22,DC-KHI,customer stockout,15612.0,tube
+2026-06-22,DC-LHE,customer stockout,12276.0,tube
+2026-06-22,DC-ISB,customer stockout,6721.0,tube
+2026-06-22,DC-MUL,customer stockout,5901.0,tube
+2026-06-22,DC-PEW,customer stockout,4633.0,tube
+2026-06-22,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-23,DC-KHI,customer stockout,15237.0,tube
+2026-06-23,DC-LHE,customer stockout,11222.0,tube
+2026-06-23,DC-ISB,customer stockout,7276.0,tube
+2026-06-23,DC-MUL,customer stockout,5055.0,tube
+2026-06-23,DC-PEW,customer stockout,4167.0,tube
+2026-06-23,RM-SILICA,material availability constraint,2342.195420505551,kg
+2026-06-24,DC-KHI,customer stockout,15239.0,tube
+2026-06-24,DC-LHE,customer stockout,12445.0,tube
+2026-06-24,DC-ISB,customer stockout,6683.0,tube
+2026-06-24,DC-MUL,customer stockout,6505.0,tube
+2026-06-24,DC-PEW,customer stockout,4582.0,tube
+2026-06-25,DC-KHI,customer stockout,14114.0,tube
+2026-06-25,DC-LHE,customer stockout,10228.0,tube
+2026-06-25,DC-ISB,customer stockout,7875.0,tube
+2026-06-25,DC-MUL,customer stockout,5897.0,tube
+2026-06-25,DC-PEW,customer stockout,5117.0,tube
+2026-06-26,DC-KHI,customer stockout,18917.0,tube
+2026-06-26,DC-LHE,customer stockout,10719.0,tube
+2026-06-26,DC-ISB,customer stockout,6210.0,tube
+2026-06-26,DC-MUL,customer stockout,4386.0,tube
+2026-06-26,DC-PEW,customer stockout,4877.0,tube
+2026-06-27,DC-LHE,customer stockout,10325.0,tube
+2026-06-27,DC-ISB,customer stockout,5366.0,tube
+2026-06-27,DC-PEW,customer stockout,3873.0,tube
+2026-06-28,DC-ISB,customer stockout,5451.0,tube
+2026-06-28,DC-PEW,customer stockout,3526.0,tube
+2026-06-29,DC-ISB,customer stockout,7291.0,tube
+2026-07-01,DC-PEW,customer stockout,1881.0,tube
+2026-07-02,DC-KHI,customer stockout,6044.0,tube
+2026-07-02,DC-MUL,customer stockout,1344.0,tube
+2026-07-07,DC-KHI,customer stockout,5509.0,tube
+2026-07-08,DC-PEW,damage,41.885419999999996,tube
+2026-07-09,DC-ISB,customer stockout,5230.0,tube
+2026-07-11,DC-KHI,customer stockout,2010.0,tube
+2026-07-11,DC-PEW,customer stockout,4968.0,tube
+2026-07-13,DC-ISB,damage,107.927628432,tube
+2026-07-20,RM-SILICA,damage,81.04939783575,kg
+2026-07-22,DC-KHI,customer stockout,23059.0,tube
+2026-07-22,PM-LABEL-CASE,material availability constraint,619.9259544145891,each
+2026-07-23,PM-LABEL-CASE,material availability constraint,1256.274363124805,each
+2026-07-24,PM-LABEL-CASE,material availability constraint,1256.274363124805,each
+2026-07-25,DC-MUL,customer stockout,166.0,tube
+2026-07-25,DC-PEW,customer stockout,867.0,tube
+2026-07-27,DC-KHI,customer stockout,10368.0,tube
+2026-07-29,PM-CARTON-IN,damage,837.2920176650027,each
+2026-07-31,DC-LHE,customer stockout,7396.0,tube
+2026-07-31,DC-MUL,customer stockout,5042.0,tube
+2026-08-01,DC-LHE,customer stockout,13363.0,tube
+2026-08-01,DC-MUL,customer stockout,6322.0,tube
+2026-08-07,DC-KHI,customer stockout,12807.0,tube
+2026-08-08,DC-KHI,customer stockout,14271.0,tube
+2026-08-09,PLANT-FG,damage,286.059104,tube
+2026-08-17,DC-MUL,customer stockout,71.0,tube
+2026-08-18,DC-MUL,customer stockout,8281.0,tube
+2026-08-19,DC-KHI,customer stockout,11427.0,tube
+2026-08-19,DC-MUL,customer stockout,6705.0,tube
+2026-08-20,PM-TAPE,damage,43.242108843537764,m
+2026-08-22,PM-LABEL-CASE,material availability constraint,100.49546865239017,each
+2026-08-25,DC-PEW,customer stockout,2564.0,tube
+2026-08-26,PM-TUBE-125,material availability constraint,14772.397228280694,each
+2026-08-27,PM-TUBE-125,material availability constraint,90908.76086464434,each
+2026-08-27,RM-PEG12,material availability constraint,83.89156192967488,kg
+2026-08-28,DC-MUL,customer stockout,4225.0,tube
+2026-08-28,RM-PEG12,material availability constraint,83.89156192967488,kg
+2026-08-29,DC-ISB,customer stockout,3791.0,tube
+2026-08-29,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-08-30,DC-LHE,customer stockout,7286.0,tube
+2026-08-31,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-01,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-02,DC-KHI,customer stockout,374.0,tube
+2026-09-02,DC-MUL,customer stockout,6387.0,tube
+2026-09-02,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-03,DC-KHI,customer stockout,22616.0,tube
+2026-09-03,DC-LHE,customer stockout,5339.0,tube
+2026-09-03,DC-MUL,customer stockout,8106.0,tube
+2026-09-03,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-04,DC-KHI,customer stockout,23847.0,tube
+2026-09-04,DC-LHE,customer stockout,15791.0,tube
+2026-09-04,DC-ISB,customer stockout,8761.0,tube
+2026-09-04,DC-MUL,customer stockout,7848.0,tube
+2026-09-04,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-05,DC-KHI,customer stockout,20216.0,tube
+2026-09-05,DC-LHE,customer stockout,16165.0,tube
+2026-09-05,DC-ISB,customer stockout,10889.0,tube
+2026-09-05,DC-MUL,customer stockout,6775.0,tube
+2026-09-05,RM-PEG12,material availability constraint,349.916365224484,kg
+2026-09-06,DC-KHI,customer stockout,17878.0,tube
+2026-09-06,DC-LHE,customer stockout,11947.0,tube
+2026-09-06,DC-ISB,customer stockout,7045.0,tube
+2026-09-06,DC-MUL,customer stockout,5885.0,tube
+2026-09-06,DC-PEW,customer stockout,1976.0,tube
+2026-09-07,DC-KHI,customer stockout,23501.0,tube
+2026-09-07,DC-LHE,customer stockout,17238.0,tube
+2026-09-07,DC-ISB,customer stockout,11591.0,tube
+2026-09-07,DC-MUL,customer stockout,8884.0,tube
+2026-09-07,DC-PEW,customer stockout,7001.0,tube
+2026-09-08,DC-LHE,customer stockout,19289.0,tube
+2026-09-08,DC-ISB,customer stockout,11875.0,tube
+2026-09-08,DC-MUL,customer stockout,8716.0,tube
+2026-09-08,DC-PEW,customer stockout,6464.0,tube
+2026-09-09,DC-KHI,customer stockout,1104.0,tube
+2026-09-09,DC-LHE,customer stockout,23812.0,tube
+2026-09-09,DC-ISB,customer stockout,10605.0,tube
+2026-09-09,DC-MUL,customer stockout,9169.0,tube
+2026-09-09,DC-PEW,customer stockout,6360.0,tube
+2026-09-10,DC-KHI,customer stockout,17838.0,tube
+2026-09-10,DC-LHE,customer stockout,17030.0,tube
+2026-09-10,DC-ISB,customer stockout,14135.0,tube
+2026-09-10,DC-PEW,customer stockout,8167.0,tube
+2026-09-11,DC-KHI,customer stockout,24063.0,tube
+2026-09-11,DC-LHE,customer stockout,9062.0,tube
+2026-09-11,DC-ISB,customer stockout,10483.0,tube
+2026-09-11,DC-PEW,customer stockout,7603.0,tube
+2026-09-12,DC-PEW,customer stockout,6365.0,tube
+2026-09-13,DC-MUL,customer stockout,901.0,tube
+2026-09-13,DC-PEW,customer stockout,6147.0,tube
+2026-09-14,RM-SILICA,material availability constraint,1537.2183412180766,kg
+2026-09-15,RM-SILICA,material availability constraint,2342.182853232559,kg
+2026-09-16,DC-LHE,customer stockout,9712.0,tube
+2026-09-16,RM-SILICA,material availability constraint,2342.182853232559,kg
+2026-09-17,RM-SILICA,material availability constraint,2342.182853232559,kg
+2026-09-18,RM-SILICA,material availability constraint,2342.182853232559,kg
+2026-09-19,RM-SILICA,material availability constraint,2342.182853232559,kg
+2026-09-22,DC-KHI,customer stockout,1431.0,tube
+2026-09-22,DC-LHE,customer stockout,4298.0,tube
+2026-09-23,DC-KHI,customer stockout,15648.0,tube
+2026-09-23,DC-LHE,customer stockout,14194.0,tube
+2026-09-23,DC-ISB,customer stockout,7903.0,tube
+2026-09-23,DC-MUL,customer stockout,5052.0,tube
+2026-09-24,DC-KHI,customer stockout,15524.0,tube
+2026-09-24,DC-ISB,customer stockout,9041.0,tube
+2026-09-24,DC-MUL,customer stockout,6613.0,tube
+2026-09-24,RM-SLS,material availability constraint,78.59244407393032,kg
+2026-09-25,DC-ISB,customer stockout,7446.0,tube
+2026-09-25,DC-MUL,customer stockout,6337.0,tube
+2026-09-25,DC-PEW,customer stockout,4957.0,tube
+2026-09-29,DC-LHE,customer stockout,8409.0,tube
+2026-09-30,DC-KHI,customer stockout,4093.0,tube
+2026-09-30,DC-LHE,customer stockout,15043.0,tube

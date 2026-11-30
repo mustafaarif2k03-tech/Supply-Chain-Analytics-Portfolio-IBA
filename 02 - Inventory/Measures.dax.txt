@@ -1,0 +1,12 @@
+-- Add as individual measures (name before :=; expression after :=).
+Customer Demand := CALCULATE(SUM(DailyFact[gross_demand]), FILTER(DimItem, LEFT(DimItem[location],3)="DC-"))
+Customer Fulfilled := CALCULATE(SUM(DailyFact[fulfilled_demand]), FILTER(DimItem, LEFT(DimItem[location],3)="DC-"))
+Customer Fill Rate := DIVIDE([Customer Fulfilled],[Customer Demand])
+Lost Tubes := [Customer Demand]-[Customer Fulfilled]
+Average Daily On-Hand PKR := AVERAGEX(VALUES(DimDate[date]), CALCULATE(SUM(DailyFact[inventory_value])))
+Stockout Item Days := SUM(DailyFact[stockout_flag])
+Latest Reorder Alerts := CALCULATE(SUM(DailyFact[reorder_alert]), LASTDATE(DimDate[date]))
+Production Gap Tubes := SUM(Production[production_gap])
+Scenario Fill := DIVIDE(SUM(Scenarios[fulfilled]),SUM(Scenarios[demand]))
+Scenario Relevant Cost := IF(HASONEVALUE(Scenarios[scenario]) && HASONEVALUE(Scenarios[policy]), SUM(Scenarios[relevant_cost]), BLANK())
+-- Scenario fill should also be displayed by one scenario and policy, not pooled.

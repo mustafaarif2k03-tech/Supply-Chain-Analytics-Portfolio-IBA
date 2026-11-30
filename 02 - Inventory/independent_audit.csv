@@ -1,0 +1,371 @@
+check,recomputed,reference,result,detail
+PLANT-FG mean_daily,43669.18681318681,43669.18681318681,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG sd_daily,49821.54174326799,49821.54174326799,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG lead_mean,1.0,1.0,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG lead_sd,0.0,0.0,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG safety_stock,102320.93708123449,102320.93708123449,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG formula_ROP,145990.1238944213,145990.1238944213,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG EOQ,175383.17430500913,175383.17430500913,PASS,Recomputed from raw training data and independent stdlib formulas
+PLANT-FG holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI mean_daily,16851.736263736264,16851.736263736264,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI sd_daily,3596.109328390445,3596.1093283904447,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI lead_mean,3.288,3.288,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI lead_sd,2.895536052660727,2.8955360526607268,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI safety_stock,101103.15940300577,101103.15940300575,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI formula_ROP,156511.66823817062,156511.66823817056,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI EOQ,84391.42608228886,84391.42608228886,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-KHI holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE mean_daily,13256.649725274725,13256.649725274725,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE sd_daily,2786.8900179320754,2786.8900179320754,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE lead_mean,5.186046511627907,5.186046511627907,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE lead_sd,2.7265117419644036,2.7265117419644036,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE safety_stock,75367.19063091732,75367.19063091732,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE formula_ROP,144116.79269455135,144116.79269455135,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE EOQ,74850.18699411346,74850.18699411346,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-LHE holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB mean_daily,7912.3351648351645,7912.3351648351645,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB sd_daily,1701.2807758146528,1701.2807758146528,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB lead_mean,6.338582677165355,6.338582677165355,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB lead_sd,3.2027281833653842,3.2027281833653842,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB safety_stock,52782.36104694098,52782.36104694098,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB formula_ROP,102935.35165869145,102935.35165869145,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB EOQ,57826.69037666164,57826.69037666164,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-ISB holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL mean_daily,6479.0329670329675,6479.0329670329675,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL sd_daily,1460.2177671103914,1460.2177671103914,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL lead_mean,4.055555555555555,4.055555555555555,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL lead_sd,2.6602422613154784,2.6602422613154784,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL safety_stock,35909.499315799665,35909.499315799665,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL formula_ROP,62185.57745987781,62185.57745987781,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL EOQ,52327.63344513653,52327.63344513653,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-MUL holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW mean_daily,4942.744505494506,4942.744505494506,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW sd_daily,1061.9930385188402,1061.9930385188402,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW lead_mean,7.265625,7.265625,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW lead_sd,2.8602196242968123,2.8602196242968123,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW safety_stock,29623.761542720888,29623.761542720888,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW formula_ROP,65535.889590454404,65535.889590454404,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW EOQ,45704.61763953615,45704.61763953615,PASS,Recomputed from raw training data and independent stdlib formulas
+DC-PEW holding_unit_year,25.90968428963439,25.90968428963439,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 mean_daily,61750.74925074925,61750.74925074927,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 sd_daily,42024.76003197794,42024.76003197794,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 lead_mean,32.1,32.1,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 lead_sd,7.743072543492867,7.743072543492868,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 safety_stock,1096997.1531635616,1096997.1531635618,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 formula_ROP,3079196.2041126126,3079196.2041126136,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 EOQ,323309.1469921699,323309.14699216996,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TUBE-125 holding_unit_year,5.175,5.175,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP mean_daily,61440.44397813242,61440.44397813241,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP sd_daily,41813.580333324775,41813.580333324775,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP lead_mean,20.677419354838708,20.677419354838708,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP lead_sd,5.940746848526671,5.94074684852667,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP safety_stock,845232.9430368344,845232.9430368341,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP formula_ROP,2115662.768520153,2115662.7685201527,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP EOQ,705939.2805494178,705939.2805494177,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CAP holding_unit_year,1.08,1.08,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN mean_daily,62064.20483070229,62064.204830702285,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN sd_daily,42238.08368696259,42238.08368696259,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN lead_mean,14.741935483870968,14.741935483870968,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN lead_sd,4.739674685991884,4.739674685991884,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN Z,1.6448536269514715,1.6448536269514715,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN safety_stock,552516.5328821486,552516.5328821485,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN formula_ROP,1467463.0363541148,1467463.0363541143,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN EOQ,518155.52949776786,518155.5294977678,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-CARTON-IN holding_unit_year,2.025,2.025,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 mean_daily,853.3394996962811,853.339499696281,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 sd_daily,580.7441712961758,580.7441712961758,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 lead_mean,9.806451612903226,9.806451612903226,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 lead_sd,3.0596225784532063,3.0596225784532063,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 Z,1.6448536269514715,1.6448536269514715,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 safety_stock,5233.670725759259,5233.670725759258,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 formula_ROP,13601.903238909887,13601.903238909883,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 EOQ,10033.784021113328,10033.784021113326,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-SHIPPER-72 holding_unit_year,74.25,74.25,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE mean_daily,3465.603274276743,3465.603274276743,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE sd_daily,2358.532450774271,2358.532450774271,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE lead_mean,16.032258064516128,16.032258064516128,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE lead_sd,4.861302095582636,4.861302095582636,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE safety_stock,24751.378186942933,24751.378186942933,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE formula_ROP,80312.82422937974,80312.82422937974,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE EOQ,266485.39752480155,266485.39752480155,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-TAPE holding_unit_year,0.4275,0.4275,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE mean_daily,853.3394996962811,853.339499696281,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE sd_daily,580.7441712961758,580.7441712961758,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE lead_mean,14.545454545454545,14.545454545454545,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE lead_sd,4.758223685441095,4.758223685441095,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE safety_stock,5927.413964844164,5927.413964844164,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE formula_ROP,18339.62486951734,18339.62486951734,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE EOQ,97428.87689881449,97428.87689881447,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-LABEL-CASE holding_unit_year,0.7875,0.7875,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH mean_daily,4.33200409284593,4.3320040928459305,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH sd_daily,2.94816556346784,2.94816556346784,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH lead_mean,15.181818181818182,15.181818181818182,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH lead_sd,5.211874553712547,5.211874553712548,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH safety_stock,32.464394078251814,32.46439407825182,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH formula_ROP,98.23209257873093,98.23209257873094,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH EOQ,592.767800499162,592.767800499162,PASS,Recomputed from raw training data and independent stdlib formulas
+PM-STRETCH holding_unit_year,108.0,108.0,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING mean_daily,1287.0156159629803,1287.01561596298,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING sd_daily,875.884472245432,875.8844722454321,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING lead_mean,31.5,31.5,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING lead_sd,8.427172798709561,8.427172798709561,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING safety_stock,15260.66849280794,15260.66849280794,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING formula_ROP,55801.66039564182,55801.66039564181,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING EOQ,263807.0843477716,263807.08434777154,PASS,Recomputed from raw training data and independent stdlib formulas
+IC-INK-CODING holding_unit_year,0.675,0.675,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 mean_daily,3568.8747688318203,3568.8747688318203,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 sd_daily,2428.8143474229696,2428.8143474229696,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 lead_mean,42.86206896551724,42.86206896551724,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 lead_sd,9.195201147225168,9.195201147225168,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 safety_stock,74892.12681059224,74892.12681059224,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 formula_ROP,227861.4832815561,227861.4832815561,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 EOQ,43215.543643041274,43215.543643041274,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SORB70 holding_unit_year,69.75,69.75,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA mean_daily,1590.9634386145437,1590.9634386145435,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA sd_daily,1082.7375787123005,1082.7375787123008,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA lead_mean,57.758620689655174,57.758620689655174,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA lead_sd,13.89926815240334,13.899268152403339,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA safety_stock,48457.44079239677,48457.44079239676,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA formula_ROP,140349.2945744437,140349.29457444366,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA EOQ,24499.151598331824,24499.151598331824,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SILICA holding_unit_year,96.75,96.75,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 mean_daily,237.68610408217057,237.68610408217052,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 sd_daily,161.75838525340245,161.75838525340245,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 lead_mean,44.62068965517241,44.62068965517241,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 lead_sd,8.574937705327445,8.574937705327445,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 Z,1.6448536269514715,1.6448536269514715,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 safety_stock,3794.433115354197,3794.4331153541966,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 formula_ROP,14400.151000951739,14400.151000951737,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 EOQ,7761.882825258971,7761.88282525897,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-PEG12 holding_unit_year,144.0,144.0,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS mean_daily,119.20209449438065,119.20209449438067,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS sd_daily,81.1235406406785,81.1235406406785,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS lead_mean,43.51724137931034,43.51724137931034,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS lead_sd,10.712545014591779,10.712545014591779,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS safety_stock,2843.5408597991523,2843.5408597991536,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS formula_ROP,8030.887178830475,8030.887178830478,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS EOQ,5293.861452283536,5293.861452283537,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SLS holding_unit_year,155.25,155.25,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC mean_daily,71.3774953766331,71.37749537663312,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC sd_daily,48.57628694845715,48.57628694845716,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC lead_mean,50.41379310344828,50.41379310344828,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC lead_sd,9.159371630737052,9.159371630737052,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC Z,1.6448536269514715,1.6448536269514715,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC safety_stock,1215.8331831778366,1215.833183177837,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC formula_ROP,4814.243467337754,4814.243467337756,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC EOQ,3173.122987333212,3173.1229873332127,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CMC holding_unit_year,258.75,258.75,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF mean_daily,25.334004421154244,25.334004421154248,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF sd_daily,17.241174712307757,17.241174712307757,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF lead_mean,60.416666666666664,60.416666666666664,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF lead_sd,14.631463021342997,14.631463021342997,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF safety_stock,809.4955573489258,809.495557348926,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF formula_ROP,2340.0916577936614,2340.091657793662,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF EOQ,1813.226625656538,1813.226625656538,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-NAF holding_unit_year,281.25,281.25,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH mean_daily,19.80717534017528,19.80717534017528,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH sd_daily,13.479865437779724,13.479865437779722,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH lead_mean,52.526315789473685,52.526315789473685,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH lead_sd,8.402171816147904,8.402171816147904,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH safety_stock,247.31321841611,247.31321841611,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH formula_ROP,1287.7111652316325,1287.7111652316325,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH EOQ,1300.4379828245792,1300.4379828245792,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-SACCH holding_unit_year,427.5,427.5,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG mean_daily,95.65065037003592,95.65065037003592,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG sd_daily,65.0954956413684,65.0954956413684,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG lead_mean,52.689655172413794,52.689655172413794,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG lead_sd,12.878840476522116,12.878840476522118,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG safety_stock,2709.6808310397873,2709.6808310397873,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG formula_ROP,7749.480616054094,7749.480616054094,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG EOQ,1581.9883905220227,1581.9883905220227,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-FLAV-RG holding_unit_year,1395.0,1395.0,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL mean_daily,23.912662592507452,23.912662592507452,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL sd_daily,16.273873910341063,16.27387391034106,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL lead_mean,62.5,62.5,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL lead_sd,13.082360190277141,13.082360190277141,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL Z,1.6448536269514715,1.6448536269514715,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL safety_stock,556.3827427493811,556.382742749381,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL formula_ROP,2050.924154781097,2050.9241547810966,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL EOQ,863.7090483453375,863.7090483453375,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CRYSTAL holding_unit_year,1170.0,1170.0,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 mean_daily,0.23912662592509532,0.23912662592509526,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 sd_daily,0.16273873910342476,0.16273873910342476,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 lead_mean,47.2,47.2,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 lead_sd,16.17714437099453,16.17714437099453,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 Z,1.2815515655446008,1.2815515655446008,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 safety_stock,5.160445477314561,5.1604454773145605,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 formula_ROP,16.44722222097906,16.447222220979057,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 EOQ,32.82599437863866,32.82599437863866,PASS,Recomputed from raw training data and independent stdlib formulas
+RM-CI16035 holding_unit_year,8100.0,8100.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ mean_daily,0.038461538461538464,0.038461538461538464,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ sd_daily,0.1924399079935123,0.19243990799351227,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ lead_mean,54.666666666666664,54.666666666666664,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ lead_sd,9.605553948974867,9.605553948974867,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ safety_stock,3.0190571980971797,3.019057198097179,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ formula_ROP,5.121621300661282,5.121621300661282,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ EOQ,16.123632034114088,16.123632034114088,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-FILL-NOZ holding_unit_year,5400.0,5400.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW mean_daily,0.009615384615384616,0.009615384615384616,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW sd_daily,0.09765258795112398,0.09765258795112398,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW lead_mean,79.66666666666667,79.66666666666667,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW lead_sd,3.7859388972001824,3.7859388972001824,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW safety_stock,1.7916281591516907,1.7916281591516907,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW formula_ROP,2.5576538001773317,2.5576538001773317,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW EOQ,4.283798561514769,4.283798561514769,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SEAL-JAW holding_unit_year,19125.0,19125.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL mean_daily,0.012362637362637362,0.012362637362637362,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL sd_daily,0.11057394510750986,0.11057394510750987,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL lead_mean,87.75,87.75,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL lead_sd,15.521490478258416,15.521490478258416,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL safety_stock,2.163470579581661,2.163470579581661,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL formula_ROP,3.24829200815309,3.24829200815309,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL EOQ,5.171066305891536,5.171066305891536,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-VMIX-SEAL holding_unit_year,16875.0,16875.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO mean_daily,0.0027472527472527475,0.0027472527472527475,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO sd_daily,0.05237818112192968,0.05237818112192968,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO lead_mean,90.0,90.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO lead_sd,18.0,18.0,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO Z,2.053748910631822,2.053748910631822,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO safety_stock,1.025555109229896,1.025555109229896,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO formula_ROP,1.2728078564826433,1.2728078564826433,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO EOQ,1.144893323653094,1.144893323653094,PASS,Recomputed from raw training data and independent stdlib formulas
+MRO-SERVO holding_unit_year,76500.0,76500.0,PASS,Recomputed from raw training data and independent stdlib formulas
+BOM paste kg/1000,129.0816326530612,129.08163265306123,PASS,126.5 g target / 98% yield
+BOM RM-SORB70,0.05837862783304276,0.05837862783304276,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-SILICA,0.026024522712310733,0.026024522712310733,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-WATER-DM,0.03556735204592347,0.03556735204592347,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-PEG12,0.0038880009835259403,0.0038880009835259403,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-SLS,0.001949873605031136,0.001949873605031136,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-CMC,0.0011675725566608552,0.0011675725566608552,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-NAF,0.0004144063637479039,0.0004144063637479039,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-SACCH,0.00032400008196049505,0.00032400008196049505,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-FLAV-RG,0.001564625850340136,0.001564625850340136,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-CRYSTAL,0.000391156462585034,0.000391156462585034,PASS,"Direct explosion from BOM, excluding alternates"
+BOM RM-CI16035,3.9115646258503405e-06,3.9115646258503405e-06,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-TUBE-125,1.0101010101010102,1.0101010101010102,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-CAP,1.0050251256281406,1.0050251256281406,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-CARTON-IN,1.015228426395939,1.015228426395939,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-SHIPPER-72,0.013958682300390754,0.013958682300390842,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-TAPE,0.05668934240362806,0.056689342403628114,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-LABEL-CASE,0.013958682300390754,0.013958682300390842,PASS,"Direct explosion from BOM, excluding alternates"
+BOM PM-STRETCH,7.086167800453515e-05,7.086167800453515e-05,PASS,"Direct explosion from BOM, excluding alternates"
+BOM IC-INK-CODING,0.02105263157894737,0.02105263157894737,PASS,"Direct explosion from BOM, excluding alternates"
+BOM total PKR per tube,89.54842144817194,89.54842144817196,PASS,Independent component cost roll-up
+Demand unique keys,30576,30576,PASS,
+Inventory unique keys,30576,30576,PASS,
+Daily join row count,30576,30576,PASS,
+Daily key sets identical,True,True,PASS,
+Policy FK violations,0,0,PASS,
+Inventory balance max residual,6.83940015733242e-10,0,PASS,
+Receipt total max discrepancy,0.0,0,PASS,
+Baseline test demand,18446875.0,18446875.0,PASS,
+Baseline test fill,0.8573833779434186,0.8573833779434186,PASS,
+Normal Baseline cost,305091160.902844,305091160.902844,PASS,
+Normal Baseline fill,0.8573833779434186,0.8573833779434186,PASS,
+Normal Improved cost,110660222.25709146,110660222.25709146,PASS,
+Normal Improved fill,0.9781873081483992,0.9781873081483992,PASS,
+Lead time +30% Baseline cost,614786402.1359524,614786402.1359524,PASS,
+Lead time +30% Baseline fill,0.686638360155853,0.686638360155853,PASS,
+Lead time +30% Improved cost,148230218.1952864,148230218.1952864,PASS,
+Lead time +30% Improved fill,0.9505426257834999,0.9505426257834999,PASS,
+Demand volatility +25% Baseline cost,225620617.5338725,225620617.5338725,PASS,
+Demand volatility +25% Baseline fill,0.9004335964642802,0.9004335964642802,PASS,
+Demand volatility +25% Improved cost,108585771.21984275,108585771.21984275,PASS,
+Demand volatility +25% Improved fill,0.9789466807545475,0.9789466807545475,PASS,
+Service target 90% Baseline cost,305091160.902844,305091160.902844,PASS,
+Service target 90% Baseline fill,0.8573833779434186,0.8573833779434186,PASS,
+Service target 90% Improved cost,100630281.74491045,100630281.74491045,PASS,
+Service target 90% Improved fill,0.9780940132136202,0.9780940132136202,PASS,
+Service target 95% Baseline cost,305091160.902844,305091160.902844,PASS,
+Service target 95% Baseline fill,0.8573833779434186,0.8573833779434186,PASS,
+Service target 95% Improved cost,105637459.34595174,105637459.34595174,PASS,
+Service target 95% Improved fill,0.9781873081483992,0.9781873081483992,PASS,
+Service target 98% Baseline cost,305091160.902844,305091160.902844,PASS,
+Service target 98% Baseline fill,0.8573833779434186,0.8573833779434186,PASS,
+Service target 98% Improved cost,111895761.59672979,111895761.59672979,PASS,
+Service target 98% Improved fill,0.9781873081483992,0.9781873081483992,PASS,
+Holding cost +20% Baseline cost,309801373.0834128,309801373.0834128,PASS,
+Holding cost +20% Baseline fill,0.8573833779434186,0.8573833779434186,PASS,
+Holding cost +20% Improved cost,122123349.67362398,122123349.67362398,PASS,
+Holding cost +20% Improved fill,0.9775513196679655,0.9775513196679655,PASS,
+Supplier disruption Baseline cost,414293606.1745019,414293606.1745019,PASS,
+Supplier disruption Baseline fill,0.7980649839064883,0.7980649839064883,PASS,
+Supplier disruption Improved cost,191542681.89044037,191542681.89044037,PASS,
+Supplier disruption Improved fill,0.9321147890902931,0.9321147890902931,PASS,
+Workbook W2,145990.1238944213,145990.1238944213,PASS,Cached Excel formula value
+Workbook X2,175383.1743050091,175383.17430500913,PASS,Cached Excel formula value
+Workbook W3,156511.66823817056,156511.66823817056,PASS,Cached Excel formula value
+Workbook X3,84391.42608228886,84391.42608228886,PASS,Cached Excel formula value
+Workbook W4,144116.79269455135,144116.79269455135,PASS,Cached Excel formula value
+Workbook X4,74850.18699411346,74850.18699411346,PASS,Cached Excel formula value
+Workbook W5,102935.35165869143,102935.35165869145,PASS,Cached Excel formula value
+Workbook X5,57826.69037666164,57826.69037666164,PASS,Cached Excel formula value
+Workbook W6,62185.57745987782,62185.57745987781,PASS,Cached Excel formula value
+Workbook X6,52327.63344513653,52327.63344513653,PASS,Cached Excel formula value
+Workbook W7,65535.889590454404,65535.889590454404,PASS,Cached Excel formula value
+Workbook X7,45704.61763953615,45704.61763953615,PASS,Cached Excel formula value
+Workbook W8,3079196.2041126136,3079196.2041126136,PASS,Cached Excel formula value
+Workbook X8,323309.14699216996,323309.14699216996,PASS,Cached Excel formula value
+Workbook W9,2115662.7685201527,2115662.7685201527,PASS,Cached Excel formula value
+Workbook X9,705939.2805494177,705939.2805494177,PASS,Cached Excel formula value
+Workbook W10,1467463.0363541143,1467463.0363541143,PASS,Cached Excel formula value
+Workbook X10,518155.5294977678,518155.5294977678,PASS,Cached Excel formula value
+Workbook W11,13601.903238909883,13601.903238909883,PASS,Cached Excel formula value
+Workbook X11,10033.784021113326,10033.784021113326,PASS,Cached Excel formula value
+Workbook W12,80312.82422937974,80312.82422937974,PASS,Cached Excel formula value
+Workbook X12,266485.39752480155,266485.39752480155,PASS,Cached Excel formula value
+Workbook W13,18339.62486951734,18339.62486951734,PASS,Cached Excel formula value
+Workbook X13,97428.87689881447,97428.87689881447,PASS,Cached Excel formula value
+Workbook W14,98.23209257873094,98.23209257873094,PASS,Cached Excel formula value
+Workbook X14,592.767800499162,592.767800499162,PASS,Cached Excel formula value
+Workbook W15,55801.660395641804,55801.66039564181,PASS,Cached Excel formula value
+Workbook X15,263807.08434777154,263807.08434777154,PASS,Cached Excel formula value
+Workbook W16,227861.4832815561,227861.4832815561,PASS,Cached Excel formula value
+Workbook X16,43215.543643041274,43215.543643041274,PASS,Cached Excel formula value
+Workbook W17,140349.29457444366,140349.29457444366,PASS,Cached Excel formula value
+Workbook X17,24499.151598331824,24499.151598331824,PASS,Cached Excel formula value
+Workbook W18,14400.151000951735,14400.151000951737,PASS,Cached Excel formula value
+Workbook X18,7761.88282525897,7761.88282525897,PASS,Cached Excel formula value
+Workbook W19,8030.887178830479,8030.887178830478,PASS,Cached Excel formula value
+Workbook X19,5293.861452283537,5293.861452283537,PASS,Cached Excel formula value
+Workbook W20,4814.243467337756,4814.243467337756,PASS,Cached Excel formula value
+Workbook X20,3173.1229873332127,3173.1229873332127,PASS,Cached Excel formula value
+Workbook W21,2340.0916577936614,2340.091657793662,PASS,Cached Excel formula value
+Workbook X21,1813.226625656538,1813.226625656538,PASS,Cached Excel formula value
+Workbook W22,1287.7111652316325,1287.7111652316325,PASS,Cached Excel formula value
+Workbook X22,1300.4379828245792,1300.4379828245792,PASS,Cached Excel formula value
+Workbook W23,7749.480616054094,7749.480616054094,PASS,Cached Excel formula value
+Workbook X23,1581.9883905220227,1581.9883905220227,PASS,Cached Excel formula value
+Workbook W24,2050.924154781096,2050.9241547810966,PASS,Cached Excel formula value
+Workbook X24,863.7090483453375,863.7090483453375,PASS,Cached Excel formula value
+Workbook W25,16.447222220979054,16.447222220979057,PASS,Cached Excel formula value
+Workbook X25,32.82599437863866,32.82599437863866,PASS,Cached Excel formula value
+Workbook W26,5.1216213006612765,5.121621300661282,PASS,Cached Excel formula value
+Workbook X26,16.123632034114088,16.123632034114088,PASS,Cached Excel formula value
+Workbook W27,2.557653800177329,2.5576538001773317,PASS,Cached Excel formula value
+Workbook X27,4.283798561514769,4.283798561514769,PASS,Cached Excel formula value
+Workbook W28,3.2482920081530824,3.24829200815309,PASS,Cached Excel formula value
+Workbook X28,5.171066305891536,5.171066305891536,PASS,Cached Excel formula value
+Workbook W29,1.2728078564826373,1.2728078564826433,PASS,Cached Excel formula value
+Workbook X29,1.144893323653094,1.144893323653094,PASS,Cached Excel formula value

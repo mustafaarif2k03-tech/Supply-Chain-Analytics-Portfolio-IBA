@@ -1,0 +1,15 @@
+# AI use and correction log
+Illustrative model built from public information and synthetic data. Not company internal data.
+
+- Prior Claude dialogue and original log retained in 00_BOM. Prior fiscal year correction, earlier mistaken validation band and missing frozen v3 file documented. Original Python generator executed; 17 original checks pass. Formula output reproduced as PKR 89.548421 per tube. Original test comparing line cost to itself is not independent; new workbook formulas calculate from quantities and costs.
+- Prompt: user supplied history and files and asked to take over and complete Milestone 2. ChatGPT audited draft and proposed 28 item-locations, 1,092 dates, four MRO spares. User requested complete deliverable without further discussion; no actual student approval given. Candidate version used deliberately, approval remains open.
+- Replaced unavailable M1 file with labeled seed-42 demand proxy. Kept original dates/scale approximately, not the original data. Corrected BOM basis and quantity aliases; did not alter formulation. Capacity set conservatively with assumptions. Avoided double counting routing yields. Preserved original IDs.
+- Generated and executed network simulation; fixed initial logic that flagged all component lines when production fell short, instead mark each independently constrained material. Added storage capacity validation and supplier historical lead statistics. 21 network checks pass; baseline reproducibility verified against independent scenario run.
+- Built Excel formula workbook; inspected DLT, ROP, EOQ differences and total cost using spreadsheet engine. No desktop Excel/Power Query execution. Built HTML role dashboards; direct local file navigation blocked in browser test, loaded exact local HTML content and verified tabs/filters and no JS errors. Actual screenshots produced. 
+- Student still must verify evidence, approve BOM, rerun Python, independently check three calculations, understand policy assumptions, replace proxy with genuine M1 if available, insert repo URL and submit. Do not claim student completed these steps.
+
+## Final technical completion pass
+- Independently recomputed all 28 demand/lead statistics, ROP, EOQ and holding cost using raw CSVs and Python standard library; independently exploded BOM and checked scenario accounting, raw joins and cached workbook values. 370/370 checks passed. This is an AI-assisted technical audit, not student verification.
+- Added complete typed Power Query M imports, daily join validation, receipt aggregation, date dimension, DAX definitions and desktop instructions. Equivalent joins checked in Python; no Excel M-engine execution or native slicer claim.
+- Added Colab launcher and a public evidence addendum confirming FY2025 gross/net revenue and FY2026 anchors; primary PSX report downloads failed in this pass. No new operational facts inferred.
+- Kept student approval and repository URL explicitly pending; did not fabricate missing M1 v3 or a GitHub repository.

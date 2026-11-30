@@ -1,0 +1,21 @@
+LoadCsv("01_Data/inventory_daily.csv", {
+    {"date", type date},
+    {"key", type text},
+    {"sku", type text},
+    {"location", type text},
+    {"uom", type text},
+    {"opening_stock", type number},
+    {"receipts", type number},
+    {"issues", type number},
+    {"adjustments", type number},
+    {"closing_stock", type number},
+    {"inventory_position", type number},
+    {"allocated_stock", type number},
+    {"on_order", type number},
+    {"backorders", type number},
+    {"aged_stock", type number},
+    {"expired_qty", type number},
+    {"damage_qty", type number},
+    {"order_qty", type number},
+    {"bom_version", type text}
+})

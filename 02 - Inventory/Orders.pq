@@ -1,0 +1,20 @@
+LoadCsv("01_Data/replenishment_orders.csv", {
+    {"order_id", type text},
+    {"PR_ID", type text},
+    {"PO_ID", type text},
+    {"order_type", type text},
+    {"key", type text},
+    {"sku", type text},
+    {"location", type text},
+    {"supplier", type text},
+    {"order_date", type date},
+    {"approval_date", type date},
+    {"ordered_qty", type number},
+    {"expected_date", type date},
+    {"actual_receipt_date", type date},
+    {"received_qty", type number},
+    {"partial_delivery", type number},
+    {"bom_version", type text},
+    {"status", type text},
+    {"actual_lead_time_days", type number}
+})

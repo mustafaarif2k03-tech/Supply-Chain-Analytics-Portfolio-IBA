@@ -1,0 +1,7 @@
+location,site_type,region,bin,storage_type,capacity_basis
+PLANT-KOT,assumed manufacturing site,Kotri,FG/RM/PM/MRO segregated,segregated stores,item-specific; costs_and_policy.csv
+DC-KHI,assumed DC,KHI,FG,ambient,item-specific; costs_and_policy.csv
+DC-LHE,assumed DC,LHE,FG,ambient,item-specific; costs_and_policy.csv
+DC-ISB,assumed DC,ISB,FG,ambient,item-specific; costs_and_policy.csv
+DC-MUL,assumed DC,MUL,FG,ambient,item-specific; costs_and_policy.csv
+DC-PEW,assumed DC,PEW,FG,ambient,item-specific; costs_and_policy.csv

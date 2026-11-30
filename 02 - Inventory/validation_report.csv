@@ -1,0 +1,22 @@
+check,result,detail
+unique daily grain,PASS,30576
+28 x 1092 rows,PASS,30576
+stock flow,PASS,all rows
+nonnegative stock and pipeline,PASS,all rows
+inventory position,PASS,all rows
+customer demand balance,PASS,DCs only
+weekly allocation,PASS,156 weeks; replacement proxy
+BOM usage,PASS,18 purchased materials
+capacity,PASS,every day
+order receipt reconciliation,PASS,1721 orders
+receipt FK,PASS,order receipts
+order date sequence,PASS,actual receipts >= order dates
+order key FK,PASS,all orders
+receipt sum equals orders received,PASS,by order
+opening continuity,PASS,all consecutive dates
+scenario normal baseline reproducible,PASS,same state and demand
+no null fact keys,PASS,all rows
+train cutoff,PASS,2025-10-06
+transfer physical conservation,PASS,shipments=receipts+in transit
+closing storage capacity,PASS,all closing stock
+nonnegative relevant costs,PASS,all scenarios
