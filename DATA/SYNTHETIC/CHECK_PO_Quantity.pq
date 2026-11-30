@@ -1,0 +1,1 @@
+Table.AddColumn(P2P_Lines,"PO_Qty_Check",each if [PO_Quantity]=null then "FAIL" else if [PO_Quantity]>0 then "PASS" else "FAIL",type text)

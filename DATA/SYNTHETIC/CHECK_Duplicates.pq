@@ -1,0 +1,1 @@
+let G=Table.Group(P2P_Lines,{"Line_ID"},{{"Rows",each Table.RowCount(_),Int64.Type}}), F=Table.SelectRows(G, each [Rows]>1) in F

@@ -1,0 +1,9 @@
+Reference aggregate check,Sum of published values,Published benchmark,Difference,Status
+Category spend,121977606831.18,121977606831.18,0.0,MATCH
+Category count,10000,10000,0,MATCH
+Monthly spend,121977606831.18,121977606831.18,0.0,MATCH
+Supplier risk,121977606831.18,121977606831.18,0.0,MATCH
+Savings,16339005756.26,16339005756.26,0.0,MATCH
+Leakage,259481564.78,259481564.78,0.0,MATCH
+Invoice status count,10000,10000,0,MATCH
+Payment status count,10000,10000,0,MATCH

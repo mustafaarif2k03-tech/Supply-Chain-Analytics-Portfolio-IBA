@@ -1,0 +1,4 @@
+# Independent script: Python standard library; optional Excel answer key:
+xlsxwriter>=3.1
+# Native Windows Excel automation only (Excel desktop must be installed):
+pywin32>=306; platform_system == "Windows"

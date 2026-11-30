@@ -1,0 +1,1 @@
+Table.AddColumn(P2P_Lines,"Date_Check",each if [PR_Created_Date]=null or [PO_Issue_Date]=null then "MISSING" else if [PR_Created_Date]<=[PO_Issue_Date] then "PASS" else "FAIL",type text)

@@ -1,0 +1,34 @@
+Task,Requirement,Current evidence,Acceptance status
+1,Import transaction CSV,M recipes and Windows builder prepared; not executed,Not complete
+2,Set data types,M recipes and Windows builder prepared; not executed,Not complete
+3,Create reference query,M recipes and Windows builder prepared; not executed,Not complete
+4,Duplicate line IDs,M recipes and Windows builder prepared; not executed,Not complete
+5,Positive PO quantity,M recipes and Windows builder prepared; not executed,Not complete
+6,Receipt and accepted quantities,M recipes and Windows builder prepared; not executed,Not complete
+7,PR before PO,M recipes and Windows builder prepared; not executed,Not complete
+8,Record checks and disable load,M recipes and Windows builder prepared; not executed,Not complete
+9,Supplier master,M recipes and Windows builder prepared; not executed,Not complete
+10,Merge supplier attributes,M recipes and Windows builder prepared; not executed,Not complete
+11,PO month and overdue flag,M recipes and Windows builder prepared; not executed,Not complete
+12,Load tblP2P,M recipes and Windows builder prepared; not executed,Not complete
+13,CONTROL and validation log,Reference benchmarks and validation template; actual checks pending,Not complete
+14,Spend category,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+15,Supplier spend and share,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+16,Department and plant,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+17,PR to PO cycle,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+18,Supplier OTIF,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+19,Quality issues,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+20,Invoice exceptions,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+21,Savings and leakage,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+22,Payments,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+23,Monthly trend,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+24,Open item analysis,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+25,Supplier scorecard and risk,Guide table reference and Python grouping logic; native pivot execution pending,Not complete
+26,Chart pivots,Automation prepared; Excel chart/slicer tests pending,Not complete
+27,Slicers,Automation prepared; Excel chart/slicer tests pending,Not complete
+28,Procurement manager,Reference dashboard built; actual native dashboard and screenshots pending,Not complete
+29,User department,Reference dashboard built; actual native dashboard and screenshots pending,Not complete
+30,CEO,Reference dashboard built; actual native dashboard and screenshots pending,Not complete
+31,Python comparison,Independent verifier syntax checked; course CSV execution and instructor script missing,Not complete
+32,AI KPI audit,AI definition review prepared; raw-data confirmation and student acceptance pending,Not complete
+33,Acceptance and submission,"Blocked: original files, refresh, slicer and peer handover tests",Not complete

@@ -1,0 +1,9 @@
+let
+ Source = Table.PromoteHeaders(Csv.Document(File.Contents("REPLACE_WITH_ABSOLUTE_FOLDER_PATH/P2P_10000_Lines.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),
+ Blanks = Table.ReplaceValue(Source,"",null,Replacer.ReplaceValue,Table.ColumnNames(Source)),
+ Typed = Table.TransformColumnTypes(Blanks,{{"Accepted_Quantity", type number},{"Amount_Paid_PKR", type number},{"Delivery_Delay_Days", type number},{"Discount_Leakage_PKR", type number},{"Invoice_Net_Value_PKR", type number},{"Open_PO_Quantity", type number},{"PO_Line_Value_PKR", type number},{"PO_Quantity", type number},{"PR_to_PO_Days", type number},{"Realized_Sourcing_Savings_PKR", type number},{"Received_Quantity", type number},{"Rejected_Quantity", type number},{"Supplier_OTIF_Flag", type number},{"PR_Created_Date", type date},{"PO_Issue_Date", type date},{"GR_Date", type date},{"Invoice_Date", type date},{"Payment_Date", type date},{"Payment_Due_Date", type date}},"en-US"),
+ Joined = Table.NestedJoin(Typed,{"Awarded_Supplier_ID"},Supplier_Master,{"Supplier_ID"},"Supplier_Master",JoinKind.LeftOuter),
+ Expanded = Table.ExpandTableColumn(Joined,"Supplier_Master",{"Segment","Risk_Rating","Qualification_Status","Activity_Status"},{"Supplier_Master.Segment","Supplier_Master.Risk_Rating","Supplier_Master.Qualification_Status","Supplier_Master.Activity_Status"}),
+ Month = Table.AddColumn(Expanded,"PO_Month",each if [PO_Issue_Date]=null then null else Date.ToText([PO_Issue_Date],"yyyy-MM"),type text),
+ Overdue = Table.AddColumn(Month,"Overdue_Unpaid_Flag",each if [Payment_Due_Date]=null then null else if [Payment_Date]=null and [Payment_Due_Date]<#date(2026,11,23) then 1 else 0,Int64.Type)
+ in Overdue

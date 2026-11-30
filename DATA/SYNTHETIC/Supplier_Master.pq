@@ -1,0 +1,1 @@
+let Source = Table.PromoteHeaders(Csv.Document(File.Contents("REPLACE_WITH_ABSOLUTE_FOLDER_PATH/Supplier_Master.csv"),[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]), Typed = Table.TransformColumnTypes(Source,{{"Supplier_ID",type text}}) in Typed

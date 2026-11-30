@@ -1,0 +1,1 @@
+Table.AddColumn(P2P_Lines,"Receipt_Check",each if [Received_Quantity]=null or [Accepted_Quantity]=null then "REVIEW" else if [Received_Quantity]>=0 and [Accepted_Quantity]>=0 and [Accepted_Quantity]<=[Received_Quantity] then "PASS" else "FAIL",type text)
